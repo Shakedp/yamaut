@@ -31,14 +31,16 @@ def notes(e):
 
 
 items = []
-for e in reversed(eps):
+for e in eps:
     n = notes(e)
     items.append(f"""    <item>
       <title>{escape(e['title'])}</title>
       <link>{BASE}/</link>
       <guid isPermaLink="false">yamaut-{e['number']:02d}</guid>
       <pubDate>{e['pubDate']}</pubDate>
+      <itunes:season>{e['season']}</itunes:season>
       <itunes:episode>{e['number']}</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>{e['duration']}</itunes:duration>
       <itunes:summary>{escape(e['summary'])}</itunes:summary>
       <description>{escape(n)}</description>
@@ -57,6 +59,8 @@ feed = f"""<?xml version="1.0" encoding="UTF-8"?>
     <description>{escape(DESC)}</description>
     <itunes:author>NotebookLM</itunes:author>
     <itunes:summary>{escape(DESC)}</itunes:summary>
+    <itunes:type>serial</itunes:type>
+    <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
 {chr(10).join(items)}
   </channel>

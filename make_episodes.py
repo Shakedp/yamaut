@@ -23,7 +23,7 @@ EPISODES = [  # (lesson, part, audio file in lesson dir)
 ]
 SOURCES = {2: "https://www.youtube.com/watch?v=zJ-4tj1t9Xo", 3: "https://www.youtube.com/watch?v=ldzLv4Ivc-M",
            4: "https://www.youtube.com/watch?v=L43s3alM5Vw", 6: "https://www.youtube.com/watch?v=Gz6Xli1lnko"}
-BASE_DATE = datetime(2026, 12, 3, 8, 0, tzinfo=timezone.utc)
+BASE_DATE = datetime(2026, 12, 2, 12, 0, tzinfo=timezone.utc)  # all in the past; lesson 1 newest so it tops newest-first lists
 
 
 def secs(stamp):
@@ -70,7 +70,7 @@ for n, (lesson, part, fname) in enumerate(EPISODES, 1):
                         str(out)], check=True)
     eps.append({"number": n, "title": title, "summary": meta["summary"], "file": out.name,
                 "length": out.stat().st_size, "duration": fmt(dur(out)), "chapters": meta["chapters"],
-                "pubDate": format_datetime(BASE_DATE + timedelta(hours=n)),
+                "pubDate": format_datetime(BASE_DATE - timedelta(hours=n)), "season": lesson,
                 **({"source_url": SOURCES[lesson]} if lesson in SOURCES else {})})
     print(f"{n:02d} {title} {eps[-1]['duration']}")
 (REPO / "episodes.json").write_text(json.dumps(eps, ensure_ascii=False, indent=1))
