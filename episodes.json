@@ -3,6 +3,8 @@
   "guid": "yamaut-L1-p1",
   "title": "שיעור 1 חלק 1 מתוך 3: סוגי כלי שיט, תורן, וונטות ומנור",
   "season": 1,
+  "episode": 1,
+  "slot": 1,
   "file": "L1-p1-t1c.mp3",
   "summary": "סלופ, קאץ' וקטמרן, מונחי היאכטה, התורן והוונטות, המנור והמעלן, וההבדל בין הבומג'ק לטופינג ליפט.",
   "chapters": [
@@ -49,6 +51,8 @@
   "guid": "yamaut-L1-p2",
   "title": "שיעור 1 חלק 2 מתוך 3: קיל, שוקה, חלוץ ושאלות מאגר",
   "season": 1,
+  "episode": 2,
+  "slot": 2,
   "file": "L1-p2-t1c.mp3",
   "summary": "תפקידי הקיל והשוקה, ההגה והמדחף, שאלות 119 ו-294 במאגר, החלוץ והג'יברולר, שכיפים, ריפים ואיזון המפרשים.",
   "chapters": [
@@ -95,6 +99,8 @@
   "guid": "yamaut-L1-p3",
   "title": "שיעור 1 חלק 3 מתוך 3: מפנים, שושנת הרוחות, סיבוב ומהפך",
   "season": 1,
+  "episode": 3,
+  "slot": 3,
   "file": "L1-p3-t1c.mp3",
   "summary": "ג'נקר וספינקר, מול הרוח ועם הרוח, מפנים, כוח הדחף וכוח העילוי, גזרות שושנת הרוחות, סיבוב, מהפך מבוקר וכלל 15 הקשרים של רספן.",
   "chapters": [
@@ -141,6 +147,8 @@
   "guid": "yamaut-L2-p1",
   "title": "שיעור 2 חלק 1 מתוך 5: מבנה המבחן, זוויות שיוט, הטיה וסטייה",
   "season": 2,
+  "episode": 1,
+  "slot": 21,
   "file": "L2-p1-t1c.mp3",
   "summary": "מבנה מבחן משיט 30 ומאגר השאלות, ואחריו מפנים, זוויות השיוט, עלייה וירידה, סיבוב ומהפך, הטיה וסטייה.",
   "chapters": [
@@ -181,12 +189,14 @@
   "number": 4,
   "length": 8771952,
   "duration": "12:11",
-  "pubDate": "Wed, 02 Dec 2026 08:00:00 +0000"
+  "pubDate": "Tue, 01 Dec 2026 15:00:00 +0000"
  },
  {
   "guid": "yamaut-L2-p2",
   "title": "שיעור 2 חלק 2 מתוך 5: איזון מפרשים, הגדרות חוקיות והיררכיית פינוי",
   "season": 2,
+  "episode": 2,
+  "slot": 22,
   "file": "L2-p2-t1c.mp3",
   "summary": "איך צירופי מפרשים בסלופ ובקאץ' גורמים לעלייה או לירידה מהרוח, הגדרות סירה, ספינה ומסע לאומי, המושג 'בדרך' והיררכיית חמש המשפחות.",
   "chapters": [
@@ -227,12 +237,14 @@
   "number": 5,
   "length": 8340337,
   "duration": "11:35",
-  "pubDate": "Wed, 02 Dec 2026 07:00:00 +0000"
+  "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000"
  },
  {
   "guid": "yamaut-L2-p4",
   "title": "שיעור 2 חלק 4 מתוך 5: זכות קדימה: עקיפה, חרטום מול חרטום וחצייה",
   "season": 2,
+  "episode": 4,
+  "slot": 24,
   "file": "L2-p4-t1c.mp3",
   "summary": "שלוש סיטואציות המפגש בים, סדר הפתרון לפי עקיפה, משפחות ואותה משפחה, וחוקי הפינוי בין מפרשיות.",
   "chapters": [
@@ -273,12 +285,14 @@
   "number": 6,
   "length": 6025371,
   "duration": "8:22",
-  "pubDate": "Wed, 02 Dec 2026 06:00:00 +0000"
+  "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000"
  },
  {
   "guid": "yamaut-L2-p5",
   "title": "שיעור 2 חלק 5 מתוך 5: שושנת התנגשויות, תעלות, מצופים ודגלי קוד",
   "season": 2,
+  "episode": 5,
+  "slot": 25,
   "file": "L2-p5-t1c.mp3",
   "summary": "פתרון שאלות שושנת ההתנגשויות, חוקי תעלות ושיטות המצופים, מפגשים במצבים לא ברורים, שאלת מבחן לדוגמה ומשמעות דגלי הקוד.",
   "chapters": [
@@ -319,7 +333,7 @@
   "number": 7,
   "length": 7298344,
   "duration": "10:08",
-  "pubDate": "Wed, 02 Dec 2026 05:00:00 +0000"
+  "pubDate": "Tue, 01 Dec 2026 11:00:00 +0000"
  },
  {
   "number": 8,
@@ -362,10 +376,12 @@
     "title": "סיכום נקודות למבחן"
    }
   ],
-  "pubDate": "Wed, 02 Dec 2026 04:00:00 +0000",
+  "pubDate": "Tue, 01 Dec 2026 06:00:00 +0000",
   "season": 2,
   "source_url": "https://www.youtube.com/watch?v=zJ-4tj1t9Xo",
-  "guid": "yamaut-03"
+  "guid": "yamaut-03",
+  "episode": 6,
+  "slot": 30
  },
  {
   "number": 9,
@@ -404,15 +420,19 @@
     "title": "סיכום נקודות למבחן"
    }
   ],
-  "pubDate": "Wed, 02 Dec 2026 03:00:00 +0000",
+  "pubDate": "Tue, 01 Dec 2026 05:00:00 +0000",
   "season": 2,
   "source_url": "https://www.youtube.com/watch?v=zJ-4tj1t9Xo",
-  "guid": "yamaut-04"
+  "guid": "yamaut-04",
+  "episode": 7,
+  "slot": 31
  },
  {
   "guid": "yamaut-L3-p1",
   "title": "שיעור 3 חלק 1 מתוך 4: חזרה על חוקי הדרך ויסודות אורות הלילה",
   "season": 3,
+  "episode": 1,
+  "slot": 41,
   "file": "L3-p1-t1c.mp3",
   "summary": "חזרה ממוקדת על עקיפה, היררכיית המשפחות וחוקי המפרשיות, ומבוא לאורות ניווט וזיהוי ולאור הירכתיים.",
   "chapters": [
@@ -453,7 +473,7 @@
   "number": 10,
   "length": 8160402,
   "duration": "11:20",
-  "pubDate": "Wed, 02 Dec 2026 02:00:00 +0000"
+  "pubDate": "Mon, 30 Nov 2026 19:00:00 +0000"
  },
  {
   "number": 11,
@@ -496,10 +516,12 @@
     "title": "סיכום למבחן"
    }
   ],
-  "pubDate": "Wed, 02 Dec 2026 01:00:00 +0000",
+  "pubDate": "Mon, 30 Nov 2026 10:00:00 +0000",
   "season": 3,
   "source_url": "https://www.youtube.com/watch?v=ldzLv4Ivc-M",
-  "guid": "yamaut-05"
+  "guid": "yamaut-05",
+  "episode": 5,
+  "slot": 50
  },
  {
   "number": 12,
@@ -542,15 +564,19 @@
     "title": "מיצוף צדדי וקרדינלי וסיכום"
    }
   ],
-  "pubDate": "Wed, 02 Dec 2026 00:00:00 +0000",
+  "pubDate": "Mon, 30 Nov 2026 09:00:00 +0000",
   "season": 3,
   "source_url": "https://www.youtube.com/watch?v=ldzLv4Ivc-M",
-  "guid": "yamaut-06"
+  "guid": "yamaut-06",
+  "episode": 6,
+  "slot": 51
  },
  {
   "guid": "yamaut-L4-p2",
   "title": "שיעור 4 חלק 2 מתוך 4: בום-ג'ק, היגוי והסחת המדחף",
   "season": 4,
+  "episode": 2,
+  "slot": 62,
   "file": "L4-p2-t1c.mp3",
   "summary": "בום-ג'ק ומיתר ראשי, איך ההגה מסובב את הסירה, טילר מול הגה, תופעת ההסחה בארבעת מצביה והמאבק בינה לבין הרוח.",
   "chapters": [
@@ -591,7 +617,7 @@
   "number": 13,
   "length": 8314200,
   "duration": "11:33",
-  "pubDate": "Tue, 01 Dec 2026 23:00:00 +0000"
+  "pubDate": "Sun, 29 Nov 2026 22:00:00 +0000"
  },
  {
   "number": 14,
@@ -634,10 +660,12 @@
     "title": "סיכום נקודות המבחן"
    }
   ],
-  "pubDate": "Tue, 01 Dec 2026 22:00:00 +0000",
+  "pubDate": "Sun, 29 Nov 2026 14:00:00 +0000",
   "season": 4,
   "source_url": "https://www.youtube.com/watch?v=L43s3alM5Vw",
-  "guid": "yamaut-07"
+  "guid": "yamaut-07",
+  "episode": 5,
+  "slot": 70
  },
  {
   "number": 15,
@@ -680,15 +708,19 @@
     "title": "סיכום נקודות המבחן"
    }
   ],
-  "pubDate": "Tue, 01 Dec 2026 21:00:00 +0000",
+  "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
   "season": 4,
   "source_url": "https://www.youtube.com/watch?v=L43s3alM5Vw",
-  "guid": "yamaut-08"
+  "guid": "yamaut-08",
+  "episode": 6,
+  "slot": 71
  },
  {
   "guid": "yamaut-L5-p1",
   "title": "שיעור 5 חלק 1 מתוך 4: אזורים אסורים, ציוד חירום ויסודות מזג האוויר",
   "season": 5,
+  "episode": 1,
+  "slot": 81,
   "file": "L5-p1-t1c.mp3",
   "summary": "שאלה 37 על אזורים אסורים לשיט, ציוד בטיחות וחירום על הסיפון, ויסודות המטאורולוגיה: עונות, טמפרטורה, לחץ, לחות ורוח.",
   "chapters": [
@@ -729,12 +761,14 @@
   "number": 16,
   "length": 9387279,
   "duration": "13:02",
-  "pubDate": "Tue, 01 Dec 2026 20:00:00 +0000"
+  "pubDate": "Sun, 29 Nov 2026 03:00:00 +0000"
  },
  {
   "guid": "yamaut-L5-p4",
   "title": "שיעור 5 חלק 4 מתוך 4: שקעים, חזיתות, גלים ובריזות",
   "season": 5,
+  "episode": 4,
+  "slot": 84,
   "file": "L5-p4-t1c.mp3",
   "summary": "השקע הקפריסאי והחזיתות החמה והקרה, סימונים במפות, אפיק, רכס ואוכף, סוגי גלים, ובריזות ורוחות הרים.",
   "chapters": [
@@ -775,7 +809,7 @@
   "number": 17,
   "length": 11015677,
   "duration": "15:18",
-  "pubDate": "Tue, 01 Dec 2026 19:00:00 +0000"
+  "pubDate": "Sun, 29 Nov 2026 00:00:00 +0000"
  },
  {
   "number": 18,
@@ -818,9 +852,11 @@
     "title": "המלטמי, מפות גלים וסיכום למבחן"
    }
   ],
-  "pubDate": "Tue, 01 Dec 2026 18:00:00 +0000",
+  "pubDate": "Sat, 28 Nov 2026 18:00:00 +0000",
   "season": 5,
-  "guid": "yamaut-09"
+  "guid": "yamaut-09",
+  "episode": 5,
+  "slot": 90
  },
  {
   "number": 19,
@@ -863,14 +899,18 @@
     "title": "בריזה, מחזור הרוח ורוחות הרים"
    }
   ],
-  "pubDate": "Tue, 01 Dec 2026 17:00:00 +0000",
+  "pubDate": "Sat, 28 Nov 2026 17:00:00 +0000",
   "season": 5,
-  "guid": "yamaut-10"
+  "guid": "yamaut-10",
+  "episode": 6,
+  "slot": 91
  },
  {
   "guid": "yamaut-L6-p1",
   "title": "שיעור 6 חלק 1 מתוך 5: תקלות הגה, קריעת ונטה ושבר תורן",
   "season": 6,
+  "episode": 1,
+  "slot": 101,
   "file": "L6-p1-t1c.mp3",
   "summary": "מקרים ותגובות: כשלי מערכת ההגה וידית הגה חירום, אובדן דף ההגה ועוגן צף, קריעת ונטה, שבר תורן ואנטנת חירום.",
   "chapters": [
@@ -911,7 +951,7 @@
   "number": 20,
   "length": 7143424,
   "duration": "9:55",
-  "pubDate": "Tue, 01 Dec 2026 16:00:00 +0000"
+  "pubDate": "Sat, 28 Nov 2026 07:00:00 +0000"
  },
  {
   "number": 21,
@@ -954,9 +994,11 @@
     "title": "נטישה, אסדת הצלה ופירוטכניקה"
    }
   ],
-  "pubDate": "Tue, 01 Dec 2026 15:00:00 +0000",
+  "pubDate": "Fri, 27 Nov 2026 22:00:00 +0000",
   "season": 6,
   "source_url": "https://www.youtube.com/watch?v=Gz6Xli1lnko",
-  "guid": "yamaut-11"
+  "guid": "yamaut-11",
+  "episode": 6,
+  "slot": 110
  }
 ]

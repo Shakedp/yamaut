@@ -9,7 +9,7 @@
     <description>פרקי פודקאסט בעברית לפי שיעורי קורס ימאות ג' (משיט 30) של עמית הרי: מבנה יאכטה ומפרשנות, חוקי דרך ביום ובלילה, חבלים ועגינה, מטאורולוגיה ותקלות. נוצר עם NotebookLM.</description>
     <itunes:author>NotebookLM</itunes:author>
     <itunes:summary>פרקי פודקאסט בעברית לפי שיעורי קורס ימאות ג' (משיט 30) של עמית הרי: מבנה יאכטה ומפרשנות, חוקי דרך ביום ובלילה, חבלים ועגינה, מטאורולוגיה ותקלות. נוצר עם NotebookLM.</itunes:summary>
-    <itunes:type>serial</itunes:type>
+    <itunes:type>episodic</itunes:type>
     <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
@@ -58,9 +58,9 @@
       <title>שיעור 2 חלק 1 מתוך 5: מבנה המבחן, זוויות שיוט, הטיה וסטייה</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L2-p1</guid>
-      <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
       <itunes:season>2</itunes:season>
-      <itunes:episode>4</itunes:episode>
+      <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>12:11</itunes:duration>
       <itunes:summary>מבנה מבחן משיט 30 ומאגר השאלות, ואחריו מפנים, זוויות השיוט, עלייה וירידה, סיבוב ומהפך, הטיה וסטייה.</itunes:summary>
@@ -72,9 +72,9 @@
       <title>שיעור 2 חלק 2 מתוך 5: איזון מפרשים, הגדרות חוקיות והיררכיית פינוי</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L2-p2</guid>
-      <pubDate>Wed, 02 Dec 2026 07:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
       <itunes:season>2</itunes:season>
-      <itunes:episode>5</itunes:episode>
+      <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>11:35</itunes:duration>
       <itunes:summary>איך צירופי מפרשים בסלופ ובקאץ' גורמים לעלייה או לירידה מהרוח, הגדרות סירה, ספינה ומסע לאומי, המושג 'בדרך' והיררכיית חמש המשפחות.</itunes:summary>
@@ -86,9 +86,9 @@
       <title>שיעור 2 חלק 4 מתוך 5: זכות קדימה: עקיפה, חרטום מול חרטום וחצייה</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L2-p4</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
       <itunes:season>2</itunes:season>
-      <itunes:episode>6</itunes:episode>
+      <itunes:episode>4</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>8:22</itunes:duration>
       <itunes:summary>שלוש סיטואציות המפגש בים, סדר הפתרון לפי עקיפה, משפחות ואותה משפחה, וחוקי הפינוי בין מפרשיות.</itunes:summary>
@@ -100,9 +100,9 @@
       <title>שיעור 2 חלק 5 מתוך 5: שושנת התנגשויות, תעלות, מצופים ודגלי קוד</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L2-p5</guid>
-      <pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
       <itunes:season>2</itunes:season>
-      <itunes:episode>7</itunes:episode>
+      <itunes:episode>5</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>10:08</itunes:duration>
       <itunes:summary>פתרון שאלות שושנת ההתנגשויות, חוקי תעלות ושיטות המצופים, מפגשים במצבים לא ברורים, שאלת מבחן לדוגמה ומשמעות דגלי הקוד.</itunes:summary>
@@ -114,9 +114,9 @@
       <title>לא סופי – שיעור 2 חלק א': מפנה, הטיה, משפחות כלי שיט וסימני יום</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-03</guid>
-      <pubDate>Wed, 02 Dec 2026 04:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
       <itunes:season>2</itunes:season>
-      <itunes:episode>8</itunes:episode>
+      <itunes:episode>6</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>11:34</itunes:duration>
       <itunes:summary>לא סופי – מבנה המבחן, סיבוב ומהפך, הטיה וסטייה, איזון מפרשים בסלופ ובקאץ', הגדרות כלי שיט, חמש המשפחות והמלכודות שלהן וכל סימני היום – לקראת מבחן משיט 30.</itunes:summary>
@@ -128,9 +128,9 @@
       <title>לא סופי – שיעור 2 חלק ב': זכות קדימה, מפרשיות ודגלים</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-04</guid>
-      <pubDate>Wed, 02 Dec 2026 03:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
       <itunes:season>2</itunes:season>
-      <itunes:episode>9</itunes:episode>
+      <itunes:episode>7</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>9:17</itunes:duration>
       <itunes:summary>לא סופי – מי מפנה למי – עקיפה, משפחות שונות ואותה משפחה, חוקי המפרשיות ומפנה לא ברור, תעלה צרה ומפרץ אילת, ודגלי A, B, C+N, O ו-Q וסימני מצוקה.</itunes:summary>
@@ -142,9 +142,9 @@
       <title>שיעור 3 חלק 1 מתוך 4: חזרה על חוקי הדרך ויסודות אורות הלילה</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L3-p1</guid>
-      <pubDate>Wed, 02 Dec 2026 02:00:00 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 19:00:00 +0000</pubDate>
       <itunes:season>3</itunes:season>
-      <itunes:episode>10</itunes:episode>
+      <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>11:20</itunes:duration>
       <itunes:summary>חזרה ממוקדת על עקיפה, היררכיית המשפחות וחוקי המפרשיות, ומבוא לאורות ניווט וזיהוי ולאור הירכתיים.</itunes:summary>
@@ -156,9 +156,9 @@
       <title>לא סופי – שיעור 3 חלק א': חוקי הדרך ואורות הלילה: ניווט, תורן וגוררות</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-05</guid>
-      <pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
       <itunes:season>3</itunes:season>
-      <itunes:episode>11</itunes:episode>
+      <itunes:episode>5</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>9:57</itunes:duration>
       <itunes:summary>לא סופי – חזרה על חוקי הדרך (עוקף מפנה, היררכיית המשפחות, חוקי המפרשיות) ומעבר לאורות הלילה: אורות ניווט, אורות תורן לפי אורך, נתב, וכל תצורות הגוררת והגרור – כולל המלכודת שגוררת היא עדיין ממוכן.</itunes:summary>
@@ -170,9 +170,9 @@
       <title>לא סופי – שיעור 3 חלק ב': אורות המשפחות, צפירות ומיצוף</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-06</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
       <itunes:season>3</itunes:season>
-      <itunes:episode>12</itunes:episode>
+      <itunes:episode>6</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>20:31</itunes:duration>
       <itunes:summary>לא סופי – אורות הזיהוי של כל המשפחות (מפרשית, דייגת, מוגבל, שוקה, שולת מוקשים, ללא שליטה), כלים בעוגן ועל שרטון, צפירות חובה ורשות, ומיצוף צדדי וקרדינלי לפי שיטת IALA A ושיטת השעון.</itunes:summary>
@@ -184,9 +184,9 @@
       <title>שיעור 4 חלק 2 מתוך 4: בום-ג'ק, היגוי והסחת המדחף</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L4-p2</guid>
-      <pubDate>Tue, 01 Dec 2026 23:00:00 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 22:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
-      <itunes:episode>13</itunes:episode>
+      <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>11:33</itunes:duration>
       <itunes:summary>בום-ג'ק ומיתר ראשי, איך ההגה מסובב את הסירה, טילר מול הגה, תופעת ההסחה בארבעת מצביה והמאבק בינה לבין הרוח.</itunes:summary>
@@ -198,9 +198,9 @@
       <title>לא סופי – שיעור 4 חלק א': חבלים, כבלים, גלגלות, היגוי והסחה</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-07</guid>
-      <pubDate>Tue, 01 Dec 2026 22:00:00 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 14:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
-      <itunes:episode>14</itunes:episode>
+      <itunes:episode>5</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>10:54</itunes:duration>
       <itunes:summary>לא סופי – חבלים שזורים וכלואים, עומס עבודה בטוח של שישית ומה מחליש חבל, טיפול ובטיחות, כבלי 1×19 ו-19×10, גלגלות ורווח כוח, עקרונות ההיגוי והטילר, והסחה של מדחף ימני ושמאלי מול הרוח לפי כלל 10 הקשרים.</itunes:summary>
@@ -212,9 +212,9 @@
       <title>לא סופי – שיעור 4 חלק ב': רתיקה במרינה, עוגן מת ועגינה בעוגן</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-08</guid>
-      <pubDate>Tue, 01 Dec 2026 21:00:00 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 13:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
-      <itunes:episode>15</itunes:episode>
+      <itunes:episode>6</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>12:21</itunes:duration>
       <itunes:summary>לא סופי – הכנות לכניסה למרינה, רתיקת ירכתיים, חרטום ודופן עם בלמים וניצבים, עוגן מת וחבל מורינג שוקע, ועגינה בעוגן: מעגל עגינה, נוסחת המשך, 70 מטר ושרשרת, סוגי עוגנים ועגינה ים-תיכונית.</itunes:summary>
@@ -226,9 +226,9 @@
       <title>שיעור 5 חלק 1 מתוך 4: אזורים אסורים, ציוד חירום ויסודות מזג האוויר</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L5-p1</guid>
-      <pubDate>Tue, 01 Dec 2026 20:00:00 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 03:00:00 +0000</pubDate>
       <itunes:season>5</itunes:season>
-      <itunes:episode>16</itunes:episode>
+      <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>13:02</itunes:duration>
       <itunes:summary>שאלה 37 על אזורים אסורים לשיט, ציוד בטיחות וחירום על הסיפון, ויסודות המטאורולוגיה: עונות, טמפרטורה, לחץ, לחות ורוח.</itunes:summary>
@@ -240,9 +240,9 @@
       <title>שיעור 5 חלק 4 מתוך 4: שקעים, חזיתות, גלים ובריזות</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L5-p4</guid>
-      <pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <itunes:season>5</itunes:season>
-      <itunes:episode>17</itunes:episode>
+      <itunes:episode>4</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>15:18</itunes:duration>
       <itunes:summary>השקע הקפריסאי והחזיתות החמה והקרה, סימונים במפות, אפיק, רכס ואוכף, סוגי גלים, ובריזות ורוחות הרים.</itunes:summary>
@@ -254,9 +254,9 @@
       <title>לא סופי – שיעור 5 חלק א': ציוד חובה ויסודות המטאורולוגיה</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-09</guid>
-      <pubDate>Tue, 01 Dec 2026 18:00:00 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 18:00:00 +0000</pubDate>
       <itunes:season>5</itunes:season>
-      <itunes:episode>18</itunes:episode>
+      <itunes:episode>5</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>12:34</itunes:duration>
       <itunes:summary>לא סופי – ציוד החובה בסירה (קדום, ריתמה, SART, EPIRB, אסדת הצלה, עוגן משני) ויסודות המטאורולוגיה למבחן: לחץ תקני 1013, רוח וגלים, סולם בופור ונוסחאותיו, חצי רוח, הכלל רוח-מאיפה זרם-לאן והמלטמי.</itunes:summary>
@@ -268,9 +268,9 @@
       <title>לא סופי – שיעור 5 חלק ב': מפות סינופטיות, חזיתות ורוחות מקומיות</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-10</guid>
-      <pubDate>Tue, 01 Dec 2026 17:00:00 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 17:00:00 +0000</pubDate>
       <itunes:season>5</itunes:season>
-      <itunes:episode>19</itunes:episode>
+      <itunes:episode>6</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>12:49</itunes:duration>
       <itunes:summary>לא סופי – איך קוראים מפה סינופטית למבחן – רמה ושקע, איזוברים וכיוון הרוח בנקודה, השקע הקפריסאי והחזיתות, סוגי גלים, בריזה ורוחות קטבטית ואנבטית.</itunes:summary>
@@ -282,9 +282,9 @@
       <title>שיעור 6 חלק 1 מתוך 5: תקלות הגה, קריעת ונטה ושבר תורן</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L6-p1</guid>
-      <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 07:00:00 +0000</pubDate>
       <itunes:season>6</itunes:season>
-      <itunes:episode>20</itunes:episode>
+      <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>9:55</itunes:duration>
       <itunes:summary>מקרים ותגובות: כשלי מערכת ההגה וידית הגה חירום, אובדן דף ההגה ועוגן צף, קריעת ונטה, שבר תורן ואנטנת חירום.</itunes:summary>
@@ -296,9 +296,9 @@
       <title>לא סופי – שיעור 6: מקרי חירום בים</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-11</guid>
-      <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
+      <pubDate>Fri, 27 Nov 2026 22:00:00 +0000</pubDate>
       <itunes:season>6</itunes:season>
-      <itunes:episode>21</itunes:episode>
+      <itunes:episode>6</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>15:34</itunes:duration>
       <itunes:summary>לא סופי – סקירה מעשית של פרוטוקול החירום למבחן משיט 30: כשל היגוי, קריעת ואנטה ושבר תורן, הצפה, עלייה על שרטון, שריפה, אדם במים, סערה, נטישה לאסדת הצלה וציוד פירוטכני.</itunes:summary>
