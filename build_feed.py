@@ -36,10 +36,9 @@ for e in eps:
     items.append(f"""    <item>
       <title>{escape(e['title'])}</title>
       <link>{BASE}/</link>
-      <guid isPermaLink="false">yamaut-{e['number']:02d}</guid>
+      <guid isPermaLink="false">{e.get('guid') or f"yamaut-{e['number']:02d}"}</guid>
       <pubDate>{e['pubDate']}</pubDate>
-      <itunes:season>{e['season']}</itunes:season>
-      <itunes:episode>{e['number']}</itunes:episode>
+      <itunes:episode>{e.get('episode', e['number'])}</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>{e['duration']}</itunes:duration>
       <itunes:summary>{escape(e['summary'])}</itunes:summary>
@@ -59,7 +58,7 @@ feed = f"""<?xml version="1.0" encoding="UTF-8"?>
     <description>{escape(DESC)}</description>
     <itunes:author>NotebookLM</itunes:author>
     <itunes:summary>{escape(DESC)}</itunes:summary>
-    <itunes:type>serial</itunes:type>
+    <itunes:type>episodic</itunes:type>
     <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
 {chr(10).join(items)}
