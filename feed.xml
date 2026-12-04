@@ -13,10 +13,11 @@
     <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
-      <title>01 · שיעור 1 חלק 1 מתוך 3: סוגי כלי שיט, תורן, וונטות ומנור</title>
+      <title>שיעור 1 חלק 1 מתוך 3: סוגי כלי שיט, תורן, וונטות ומנור</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L1-p1</guid>
       <pubDate>Wed, 02 Dec 2026 11:00:00 +0000</pubDate>
+      <itunes:season>1</itunes:season>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>12:30</itunes:duration>
@@ -26,10 +27,11 @@
       <enclosure url="https://shakedp.github.io/yamaut/L1-p1-t1c.mp3" length="8998488" type="audio/mpeg"/>
     </item>
     <item>
-      <title>02 · שיעור 1 חלק 2 מתוך 3: קיל, שוקה, חלוץ ושאלות מאגר</title>
+      <title>שיעור 1 חלק 2 מתוך 3: קיל, שוקה, חלוץ ושאלות מאגר</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L1-p2</guid>
       <pubDate>Wed, 02 Dec 2026 10:00:00 +0000</pubDate>
+      <itunes:season>1</itunes:season>
       <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>10:19</itunes:duration>
@@ -39,10 +41,11 @@
       <enclosure url="https://shakedp.github.io/yamaut/L1-p2-t1c.mp3" length="7432637" type="audio/mpeg"/>
     </item>
     <item>
-      <title>03 · שיעור 1 חלק 3 מתוך 3: מפנים, שושנת הרוחות, סיבוב ומהפך</title>
+      <title>שיעור 1 חלק 3 מתוך 3: מפנים, שושנת הרוחות, סיבוב ומהפך</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L1-p3</guid>
       <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:season>1</itunes:season>
       <itunes:episode>3</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>15:28</itunes:duration>
@@ -52,11 +55,12 @@
       <enclosure url="https://shakedp.github.io/yamaut/L1-p3-t1c.mp3" length="11136973" type="audio/mpeg"/>
     </item>
     <item>
-      <title>04 · שיעור 2 חלק 1 מתוך 5: מבנה המבחן, זוויות שיוט, הטיה וסטייה</title>
+      <title>שיעור 2 חלק 1 מתוך 5: מבנה המבחן, זוויות שיוט, הטיה וסטייה</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L2-p1</guid>
-      <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-      <itunes:episode>4</itunes:episode>
+      <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>12:11</itunes:duration>
       <itunes:summary>מבנה מבחן משיט 30 ומאגר השאלות, ואחריו מפנים, זוויות השיוט, עלייה וירידה, סיבוב ומהפך, הטיה וסטייה.</itunes:summary>
@@ -65,11 +69,12 @@
       <enclosure url="https://shakedp.github.io/yamaut/L2-p1-t1c.mp3" length="8771952" type="audio/mpeg"/>
     </item>
     <item>
-      <title>05 · שיעור 2 חלק 2 מתוך 5: איזון מפרשים, הגדרות חוקיות והיררכיית פינוי</title>
+      <title>שיעור 2 חלק 2 מתוך 5: איזון מפרשים, הגדרות חוקיות והיררכיית פינוי</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L2-p2</guid>
-      <pubDate>Wed, 02 Dec 2026 07:00:00 +0000</pubDate>
-      <itunes:episode>5</itunes:episode>
+      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>11:35</itunes:duration>
       <itunes:summary>איך צירופי מפרשים בסלופ ובקאץ' גורמים לעלייה או לירידה מהרוח, הגדרות סירה, ספינה ומסע לאומי, המושג 'בדרך' והיררכיית חמש המשפחות.</itunes:summary>
@@ -78,11 +83,26 @@
       <enclosure url="https://shakedp.github.io/yamaut/L2-p2-t1c.mp3" length="8340337" type="audio/mpeg"/>
     </item>
     <item>
-      <title>06 · שיעור 2 חלק 4 מתוך 5: זכות קדימה: עקיפה, חרטום מול חרטום וחצייה</title>
+      <title>שיעור 2 חלק 3 מתוך 5: מקרים מיוחדים וסימני יום</title>
+      <link>https://shakedp.github.io/yamaut/</link>
+      <guid isPermaLink="false">yamaut-L2-p3</guid>
+      <pubDate>Tue, 01 Dec 2026 13:00:00 +0000</pubDate>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>10:44</itunes:duration>
+      <itunes:summary>גורר, נתב ומכלית בים פתוח כממוכנים, סירות חתירה, סימני הדייג, מוגבל בכושרו לתמרן ומכשול בצד אחד, מוגבל בשל שוקעו ושולת מוקשים, ללא שליטה מול מצוקה, ועוגן ושרטון.</itunes:summary>
+      <description>&lt;p&gt;גורר, נתב ומכלית בים פתוח כממוכנים, סירות חתירה, סימני הדייג, מוגבל בכושרו לתמרן ומכשול בצד אחד, מוגבל בשל שוקעו ושולת מוקשים, ללא שליטה מול מצוקה, ועוגן ושרטון.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; ממוכנים: משולש, אונייה, גורר ונתב&lt;/li&gt;&lt;li&gt;2:57 &amp;mdash; סירות חתירה וסימני הדייג&lt;/li&gt;&lt;li&gt;4:30 &amp;mdash; מוגבל בכושרו לתמרן ומכשול בצד אחד&lt;/li&gt;&lt;li&gt;5:57 &amp;mdash; שוקע, מוגבל בשל שוקעו ושולת מוקשים&lt;/li&gt;&lt;li&gt;7:14 &amp;mdash; גורר שהופך למוגבל&lt;/li&gt;&lt;li&gt;7:50 &amp;mdash; ללא שליטה אינו במצוקה&lt;/li&gt;&lt;li&gt;8:54 &amp;mdash; מלכודת שני הכדורים&lt;/li&gt;&lt;li&gt;9:36 &amp;mdash; עוגן, שרטון וקשור לרציף, וסיכום&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;מקור: &lt;a href="https://www.youtube.com/watch?v=zJ-4tj1t9Xo"&gt;השיעור המקורי&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>גורר, נתב ומכלית בים פתוח כממוכנים, סירות חתירה, סימני הדייג, מוגבל בכושרו לתמרן ומכשול בצד אחד, מוגבל בשל שוקעו ושולת מוקשים, ללא שליטה מול מצוקה, ועוגן ושרטון.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; ממוכנים: משולש, אונייה, גורר ונתב</li><li>2:57 &mdash; סירות חתירה וסימני הדייג</li><li>4:30 &mdash; מוגבל בכושרו לתמרן ומכשול בצד אחד</li><li>5:57 &mdash; שוקע, מוגבל בשל שוקעו ושולת מוקשים</li><li>7:14 &mdash; גורר שהופך למוגבל</li><li>7:50 &mdash; ללא שליטה אינו במצוקה</li><li>8:54 &mdash; מלכודת שני הכדורים</li><li>9:36 &mdash; עוגן, שרטון וקשור לרציף, וסיכום</li></ul><p>מקור: <a href="https://www.youtube.com/watch?v=zJ-4tj1t9Xo">השיעור המקורי</a></p>]]></content:encoded>
+      <enclosure url="https://shakedp.github.io/yamaut/L2-p3-t1c.mp3" length="7729355" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>שיעור 2 חלק 4 מתוך 5: זכות קדימה: עקיפה, חרטום מול חרטום וחצייה</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L2-p4</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <itunes:episode>6</itunes:episode>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>4</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>8:22</itunes:duration>
       <itunes:summary>שלוש סיטואציות המפגש בים, סדר הפתרון לפי עקיפה, משפחות ואותה משפחה, וחוקי הפינוי בין מפרשיות.</itunes:summary>
@@ -91,11 +111,12 @@
       <enclosure url="https://shakedp.github.io/yamaut/L2-p4-t1c.mp3" length="6025371" type="audio/mpeg"/>
     </item>
     <item>
-      <title>07 · שיעור 2 חלק 5 מתוך 5: שושנת התנגשויות, תעלות, מצופים ודגלי קוד</title>
+      <title>שיעור 2 חלק 5 מתוך 5: שושנת התנגשויות, תעלות, מצופים ודגלי קוד</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L2-p5</guid>
-      <pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
-      <itunes:episode>7</itunes:episode>
+      <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>5</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>10:08</itunes:duration>
       <itunes:summary>פתרון שאלות שושנת ההתנגשויות, חוקי תעלות ושיטות המצופים, מפגשים במצבים לא ברורים, שאלת מבחן לדוגמה ומשמעות דגלי הקוד.</itunes:summary>
@@ -104,37 +125,12 @@
       <enclosure url="https://shakedp.github.io/yamaut/L2-p5-t1c.mp3" length="7298344" type="audio/mpeg"/>
     </item>
     <item>
-      <title>08 · לא סופי – שיעור 2 חלק א': מפנה, הטיה, משפחות כלי שיט וסימני יום</title>
-      <link>https://shakedp.github.io/yamaut/</link>
-      <guid isPermaLink="false">yamaut-03</guid>
-      <pubDate>Wed, 02 Dec 2026 04:00:00 +0000</pubDate>
-      <itunes:episode>8</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>11:34</itunes:duration>
-      <itunes:summary>לא סופי – מבנה המבחן, סיבוב ומהפך, הטיה וסטייה, איזון מפרשים בסלופ ובקאץ', הגדרות כלי שיט, חמש המשפחות והמלכודות שלהן וכל סימני היום – לקראת מבחן משיט 30.</itunes:summary>
-      <description>&lt;p&gt;לא סופי – מבנה המבחן, סיבוב ומהפך, הטיה וסטייה, איזון מפרשים בסלופ ובקאץ&amp;#x27;, הגדרות כלי שיט, חמש המשפחות והמלכודות שלהן וכל סימני היום – לקראת מבחן משיט 30.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; מבנה המבחן: אפס טעויות בחוקי הדרך&lt;/li&gt;&lt;li&gt;1:27 &amp;mdash; מפנה ימני ושמאלי, סיבוב ומהפך&lt;/li&gt;&lt;li&gt;3:09 &amp;mdash; הטיה וטיפול חירום&lt;/li&gt;&lt;li&gt;5:01 &amp;mdash; סטייה ואיזון מפרשים בסלופ ובקאץ&amp;#x27;&lt;/li&gt;&lt;li&gt;6:23 &amp;mdash; סוגי כלי שיט, בדרך ועושה דרכו&lt;/li&gt;&lt;li&gt;7:23 &amp;mdash; חמש המשפחות ומקרים מיוחדים&lt;/li&gt;&lt;li&gt;8:41 &amp;mdash; סימני יום&lt;/li&gt;&lt;li&gt;10:26 &amp;mdash; סיכום נקודות למבחן&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;מקור: &lt;a href="https://www.youtube.com/watch?v=zJ-4tj1t9Xo"&gt;השיעור המקורי&lt;/a&gt;&lt;/p&gt;</description>
-      <content:encoded><![CDATA[<p>לא סופי – מבנה המבחן, סיבוב ומהפך, הטיה וסטייה, איזון מפרשים בסלופ ובקאץ&#x27;, הגדרות כלי שיט, חמש המשפחות והמלכודות שלהן וכל סימני היום – לקראת מבחן משיט 30.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; מבנה המבחן: אפס טעויות בחוקי הדרך</li><li>1:27 &mdash; מפנה ימני ושמאלי, סיבוב ומהפך</li><li>3:09 &mdash; הטיה וטיפול חירום</li><li>5:01 &mdash; סטייה ואיזון מפרשים בסלופ ובקאץ&#x27;</li><li>6:23 &mdash; סוגי כלי שיט, בדרך ועושה דרכו</li><li>7:23 &mdash; חמש המשפחות ומקרים מיוחדים</li><li>8:41 &mdash; סימני יום</li><li>10:26 &mdash; סיכום נקודות למבחן</li></ul><p>מקור: <a href="https://www.youtube.com/watch?v=zJ-4tj1t9Xo">השיעור המקורי</a></p>]]></content:encoded>
-      <enclosure url="https://shakedp.github.io/yamaut/03-lesson2a.mp3" length="8334956" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>09 · לא סופי – שיעור 2 חלק ב': זכות קדימה, מפרשיות ודגלים</title>
-      <link>https://shakedp.github.io/yamaut/</link>
-      <guid isPermaLink="false">yamaut-04</guid>
-      <pubDate>Wed, 02 Dec 2026 03:00:00 +0000</pubDate>
-      <itunes:episode>9</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>9:17</itunes:duration>
-      <itunes:summary>לא סופי – מי מפנה למי – עקיפה, משפחות שונות ואותה משפחה, חוקי המפרשיות ומפנה לא ברור, תעלה צרה ומפרץ אילת, ודגלי A, B, C+N, O ו-Q וסימני מצוקה.</itunes:summary>
-      <description>&lt;p&gt;לא סופי – מי מפנה למי – עקיפה, משפחות שונות ואותה משפחה, חוקי המפרשיות ומפנה לא ברור, תעלה צרה ומפרץ אילת, ודגלי A, B, C+N, O ו-Q וסימני מצוקה.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; 20 שאלות, אפס טעויות&lt;/li&gt;&lt;li&gt;0:42 &amp;mdash; עקיפה ומפגש בין משפחות שונות&lt;/li&gt;&lt;li&gt;2:19 &amp;mdash; אותה משפחה: חרטום מול חרטום וחצייה&lt;/li&gt;&lt;li&gt;3:57 &amp;mdash; חוקי המפרשיות ומפנה לא ברור&lt;/li&gt;&lt;li&gt;5:19 &amp;mdash; טכניקת המבחן, תעלה צרה ומפרץ אילת&lt;/li&gt;&lt;li&gt;6:49 &amp;mdash; דגלים וסימני מצוקה&lt;/li&gt;&lt;li&gt;8:46 &amp;mdash; סיכום נקודות למבחן&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;מקור: &lt;a href="https://www.youtube.com/watch?v=zJ-4tj1t9Xo"&gt;השיעור המקורי&lt;/a&gt;&lt;/p&gt;</description>
-      <content:encoded><![CDATA[<p>לא סופי – מי מפנה למי – עקיפה, משפחות שונות ואותה משפחה, חוקי המפרשיות ומפנה לא ברור, תעלה צרה ומפרץ אילת, ודגלי A, B, C+N, O ו-Q וסימני מצוקה.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; 20 שאלות, אפס טעויות</li><li>0:42 &mdash; עקיפה ומפגש בין משפחות שונות</li><li>2:19 &mdash; אותה משפחה: חרטום מול חרטום וחצייה</li><li>3:57 &mdash; חוקי המפרשיות ומפנה לא ברור</li><li>5:19 &mdash; טכניקת המבחן, תעלה צרה ומפרץ אילת</li><li>6:49 &mdash; דגלים וסימני מצוקה</li><li>8:46 &mdash; סיכום נקודות למבחן</li></ul><p>מקור: <a href="https://www.youtube.com/watch?v=zJ-4tj1t9Xo">השיעור המקורי</a></p>]]></content:encoded>
-      <enclosure url="https://shakedp.github.io/yamaut/04-lesson2b.mp3" length="6690081" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>10 · שיעור 3 חלק 1 מתוך 4: חזרה על חוקי הדרך ויסודות אורות הלילה</title>
+      <title>שיעור 3 חלק 1 מתוך 4: חזרה על חוקי הדרך ויסודות אורות הלילה</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L3-p1</guid>
-      <pubDate>Wed, 02 Dec 2026 02:00:00 +0000</pubDate>
-      <itunes:episode>10</itunes:episode>
+      <pubDate>Mon, 30 Nov 2026 19:00:00 +0000</pubDate>
+      <itunes:season>3</itunes:season>
+      <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>11:20</itunes:duration>
       <itunes:summary>חזרה ממוקדת על עקיפה, היררכיית המשפחות וחוקי המפרשיות, ומבוא לאורות ניווט וזיהוי ולאור הירכתיים.</itunes:summary>
@@ -143,37 +139,68 @@
       <enclosure url="https://shakedp.github.io/yamaut/L3-p1-t1c.mp3" length="8160402" type="audio/mpeg"/>
     </item>
     <item>
-      <title>11 · לא סופי – שיעור 3 חלק א': חוקי הדרך ואורות הלילה: ניווט, תורן וגוררות</title>
+      <title>שיעור 3 חלק 2 מתוך 4: אורות ראש תורן, נתב, ממוכן וגורר ונגרר</title>
       <link>https://shakedp.github.io/yamaut/</link>
-      <guid isPermaLink="false">yamaut-05</guid>
-      <pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
-      <itunes:episode>11</itunes:episode>
+      <guid isPermaLink="false">yamaut-L3-p2</guid>
+      <pubDate>Mon, 30 Nov 2026 18:00:00 +0000</pubDate>
+      <itunes:season>3</itunes:season>
+      <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>9:57</itunes:duration>
-      <itunes:summary>לא סופי – חזרה על חוקי הדרך (עוקף מפנה, היררכיית המשפחות, חוקי המפרשיות) ומעבר לאורות הלילה: אורות ניווט, אורות תורן לפי אורך, נתב, וכל תצורות הגוררת והגרור – כולל המלכודת שגוררת היא עדיין ממוכן.</itunes:summary>
-      <description>&lt;p&gt;לא סופי – חזרה על חוקי הדרך (עוקף מפנה, היררכיית המשפחות, חוקי המפרשיות) ומעבר לאורות הלילה: אורות ניווט, אורות תורן לפי אורך, נתב, וכל תצורות הגוררת והגרור – כולל המלכודת שגוררת היא עדיין ממוכן.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; פתיחה&lt;/li&gt;&lt;li&gt;0:47 &amp;mdash; עוקף מפנה, היררכיית המשפחות וחצייה&lt;/li&gt;&lt;li&gt;2:44 &amp;mdash; חוקי המפרשיות: מפנה, מעל הרוח ופרפר&lt;/li&gt;&lt;li&gt;4:19 &amp;mdash; זמני אורות ואורות ניווט&lt;/li&gt;&lt;li&gt;5:28 &amp;mdash; אורות תורן וטווחי ראייה&lt;/li&gt;&lt;li&gt;6:23 &amp;mdash; אורות זיהוי: ממוכן ונתב&lt;/li&gt;&lt;li&gt;6:55 &amp;mdash; גוררת וגרור&lt;/li&gt;&lt;li&gt;8:52 &amp;mdash; סיכום למבחן&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;מקור: &lt;a href="https://www.youtube.com/watch?v=ldzLv4Ivc-M"&gt;השיעור המקורי&lt;/a&gt;&lt;/p&gt;</description>
-      <content:encoded><![CDATA[<p>לא סופי – חזרה על חוקי הדרך (עוקף מפנה, היררכיית המשפחות, חוקי המפרשיות) ומעבר לאורות הלילה: אורות ניווט, אורות תורן לפי אורך, נתב, וכל תצורות הגוררת והגרור – כולל המלכודת שגוררת היא עדיין ממוכן.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; פתיחה</li><li>0:47 &mdash; עוקף מפנה, היררכיית המשפחות וחצייה</li><li>2:44 &mdash; חוקי המפרשיות: מפנה, מעל הרוח ופרפר</li><li>4:19 &mdash; זמני אורות ואורות ניווט</li><li>5:28 &mdash; אורות תורן וטווחי ראייה</li><li>6:23 &mdash; אורות זיהוי: ממוכן ונתב</li><li>6:55 &mdash; גוררת וגרור</li><li>8:52 &mdash; סיכום למבחן</li></ul><p>מקור: <a href="https://www.youtube.com/watch?v=ldzLv4Ivc-M">השיעור המקורי</a></p>]]></content:encoded>
-      <enclosure url="https://shakedp.github.io/yamaut/05-lesson3a.mp3" length="7169119" type="audio/mpeg"/>
+      <itunes:duration>11:11</itunes:duration>
+      <itunes:summary>אורות ראש התורן והגודל, אורות זיהוי, נתב וממוכן, ואיך מזהים גורר ונגרר לפי אורך הגורר ומשך הגרירה.</itunes:summary>
+      <description>&lt;p&gt;אורות ראש התורן והגודל, אורות זיהוי, נתב וממוכן, ואיך מזהים גורר ונגרר לפי אורך הגורר ומשך הגרירה.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; תיקון: לכל הכלים יש מנוע&lt;/li&gt;&lt;li&gt;1:08 &amp;mdash; אורות ראש תורן וגודל הכלי&lt;/li&gt;&lt;li&gt;2:45 &amp;mdash; טווחי ראייה, 225 מעלות ועקיפה&lt;/li&gt;&lt;li&gt;3:53 &amp;mdash; אורות זיהוי&lt;/li&gt;&lt;li&gt;4:37 &amp;mdash; נתב&lt;/li&gt;&lt;li&gt;5:34 &amp;mdash; ממוכן&lt;/li&gt;&lt;li&gt;6:44 &amp;mdash; גורר ונגרר&lt;/li&gt;&lt;li&gt;10:16 &amp;mdash; סיכום למבחן&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;מקור: &lt;a href="https://www.youtube.com/watch?v=ldzLv4Ivc-M"&gt;השיעור המקורי&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>אורות ראש התורן והגודל, אורות זיהוי, נתב וממוכן, ואיך מזהים גורר ונגרר לפי אורך הגורר ומשך הגרירה.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; תיקון: לכל הכלים יש מנוע</li><li>1:08 &mdash; אורות ראש תורן וגודל הכלי</li><li>2:45 &mdash; טווחי ראייה, 225 מעלות ועקיפה</li><li>3:53 &mdash; אורות זיהוי</li><li>4:37 &mdash; נתב</li><li>5:34 &mdash; ממוכן</li><li>6:44 &mdash; גורר ונגרר</li><li>10:16 &mdash; סיכום למבחן</li></ul><p>מקור: <a href="https://www.youtube.com/watch?v=ldzLv4Ivc-M">השיעור המקורי</a></p>]]></content:encoded>
+      <enclosure url="https://shakedp.github.io/yamaut/L3-p2-t1c.mp3" length="8047996" type="audio/mpeg"/>
     </item>
     <item>
-      <title>12 · לא סופי – שיעור 3 חלק ב': אורות המשפחות, צפירות ומיצוף</title>
+      <title>שיעור 3 חלק 3 מתוך 4: אורות המשפחות: מפרשית, דייג, מוגבל, ללא שליטה, עוגן ושרטון</title>
       <link>https://shakedp.github.io/yamaut/</link>
-      <guid isPermaLink="false">yamaut-06</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <itunes:episode>12</itunes:episode>
+      <guid isPermaLink="false">yamaut-L3-p3</guid>
+      <pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
+      <itunes:season>3</itunes:season>
+      <itunes:episode>3</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>20:31</itunes:duration>
-      <itunes:summary>לא סופי – אורות הזיהוי של כל המשפחות (מפרשית, דייגת, מוגבל, שוקה, שולת מוקשים, ללא שליטה), כלים בעוגן ועל שרטון, צפירות חובה ורשות, ומיצוף צדדי וקרדינלי לפי שיטת IALA A ושיטת השעון.</itunes:summary>
-      <description>&lt;p&gt;לא סופי – אורות הזיהוי של כל המשפחות (מפרשית, דייגת, מוגבל, שוקה, שולת מוקשים, ללא שליטה), כלים בעוגן ועל שרטון, צפירות חובה ורשות, ומיצוף צדדי וקרדינלי לפי שיטת IALA A ושיטת השעון.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; פתיחה ואורות מפרשית&lt;/li&gt;&lt;li&gt;2:54 &amp;mdash; דייגת, נתב ומכמורתנית&lt;/li&gt;&lt;li&gt;4:44 &amp;mdash; מוגבל, מוגבל עקב שוקה ושולת מוקשים&lt;/li&gt;&lt;li&gt;7:40 &amp;mdash; ללא שליטה וצהוב מהבהב&lt;/li&gt;&lt;li&gt;9:01 &amp;mdash; עוגן, לבן בודד ושרטון&lt;/li&gt;&lt;li&gt;12:06 &amp;mdash; צפירות חובה בראות מוגבלת&lt;/li&gt;&lt;li&gt;14:55 &amp;mdash; צפירות רשות ועקיפה&lt;/li&gt;&lt;li&gt;16:13 &amp;mdash; מיצוף צדדי וקרדינלי וסיכום&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;מקור: &lt;a href="https://www.youtube.com/watch?v=ldzLv4Ivc-M"&gt;השיעור המקורי&lt;/a&gt;&lt;/p&gt;</description>
-      <content:encoded><![CDATA[<p>לא סופי – אורות הזיהוי של כל המשפחות (מפרשית, דייגת, מוגבל, שוקה, שולת מוקשים, ללא שליטה), כלים בעוגן ועל שרטון, צפירות חובה ורשות, ומיצוף צדדי וקרדינלי לפי שיטת IALA A ושיטת השעון.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; פתיחה ואורות מפרשית</li><li>2:54 &mdash; דייגת, נתב ומכמורתנית</li><li>4:44 &mdash; מוגבל, מוגבל עקב שוקה ושולת מוקשים</li><li>7:40 &mdash; ללא שליטה וצהוב מהבהב</li><li>9:01 &mdash; עוגן, לבן בודד ושרטון</li><li>12:06 &mdash; צפירות חובה בראות מוגבלת</li><li>14:55 &mdash; צפירות רשות ועקיפה</li><li>16:13 &mdash; מיצוף צדדי וקרדינלי וסיכום</li></ul><p>מקור: <a href="https://www.youtube.com/watch?v=ldzLv4Ivc-M">השיעור המקורי</a></p>]]></content:encoded>
-      <enclosure url="https://shakedp.github.io/yamaut/06-lesson3b.mp3" length="14772954" type="audio/mpeg"/>
+      <itunes:duration>15:26</itunes:duration>
+      <itunes:summary>איך מזהים בלילה מפרשית, דייג ומכמורתן, מוגבלים בתמרון, ללא שליטה, כלי בעוגן ועל שרטון ורחפת, ואיך פותרים את שאלות התמונות במבחן.</itunes:summary>
+      <description>&lt;p&gt;איך מזהים בלילה מפרשית, דייג ומכמורתן, מוגבלים בתמרון, ללא שליטה, כלי בעוגן ועל שרטון ורחפת, ואיך פותרים את שאלות התמונות במבחן.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; קוראים אורות מלמטה למעלה&lt;/li&gt;&lt;li&gt;2:08 &amp;mdash; מפרשית ואורות רשות&lt;/li&gt;&lt;li&gt;5:06 &amp;mdash; דייג ומכמורתן&lt;/li&gt;&lt;li&gt;7:21 &amp;mdash; מוגבל בתמרון: עבודות ומכשול&lt;/li&gt;&lt;li&gt;9:46 &amp;mdash; שוקה ושולת מוקשים&lt;/li&gt;&lt;li&gt;11:01 &amp;mdash; ללא שליטה&lt;/li&gt;&lt;li&gt;11:57 &amp;mdash; עוגן, לבן בודד ושרטון&lt;/li&gt;&lt;li&gt;13:42 &amp;mdash; צהוב מנצנץ, שיטת פתרון וסיכום&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;מקור: &lt;a href="https://www.youtube.com/watch?v=ldzLv4Ivc-M"&gt;השיעור המקורי&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>איך מזהים בלילה מפרשית, דייג ומכמורתן, מוגבלים בתמרון, ללא שליטה, כלי בעוגן ועל שרטון ורחפת, ואיך פותרים את שאלות התמונות במבחן.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; קוראים אורות מלמטה למעלה</li><li>2:08 &mdash; מפרשית ואורות רשות</li><li>5:06 &mdash; דייג ומכמורתן</li><li>7:21 &mdash; מוגבל בתמרון: עבודות ומכשול</li><li>9:46 &mdash; שוקה ושולת מוקשים</li><li>11:01 &mdash; ללא שליטה</li><li>11:57 &mdash; עוגן, לבן בודד ושרטון</li><li>13:42 &mdash; צהוב מנצנץ, שיטת פתרון וסיכום</li></ul><p>מקור: <a href="https://www.youtube.com/watch?v=ldzLv4Ivc-M">השיעור המקורי</a></p>]]></content:encoded>
+      <enclosure url="https://shakedp.github.io/yamaut/L3-p3-t1c.mp3" length="11117295" type="audio/mpeg"/>
     </item>
     <item>
-      <title>13 · שיעור 4 חלק 2 מתוך 4: בום-ג'ק, היגוי והסחת המדחף</title>
+      <title>שיעור 3 חלק 4 מתוך 4: צפירות ומיצוף</title>
+      <link>https://shakedp.github.io/yamaut/</link>
+      <guid isPermaLink="false">yamaut-L3-p4</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
+      <itunes:season>3</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>10:34</itunes:duration>
+      <itunes:summary>צפירות רשות וחובה, כולל צפירות ראות מוגבלת, תמרון ועקיפה, ומיצוף צדדי וקרדינלי ביום ובלילה.</itunes:summary>
+      <description>&lt;p&gt;צפירות רשות וחובה, כולל צפירות ראות מוגבלת, תמרון ועקיפה, ומיצוף צדדי וקרדינלי ביום ובלילה.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; צפירות רשות וצפירות חובה&lt;/li&gt;&lt;li&gt;1:08 &amp;mdash; ראות מוגבלת וגורם מסתיר&lt;/li&gt;&lt;li&gt;2:01 &amp;mdash; סימון ואורך הצפירות&lt;/li&gt;&lt;li&gt;2:46 &amp;mdash; צפירות חובה בערפל&lt;/li&gt;&lt;li&gt;4:23 &amp;mdash; צפירות תמרון ועקיפה&lt;/li&gt;&lt;li&gt;6:20 &amp;mdash; מיצוף צדדי: IALA A ו-B&lt;/li&gt;&lt;li&gt;7:28 &amp;mdash; מיצוף קרדינלי ביום ובלילה&lt;/li&gt;&lt;li&gt;9:42 &amp;mdash; סיכום למבחן&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;מקור: &lt;a href="https://www.youtube.com/watch?v=ldzLv4Ivc-M"&gt;השיעור המקורי&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>צפירות רשות וחובה, כולל צפירות ראות מוגבלת, תמרון ועקיפה, ומיצוף צדדי וקרדינלי ביום ובלילה.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; צפירות רשות וצפירות חובה</li><li>1:08 &mdash; ראות מוגבלת וגורם מסתיר</li><li>2:01 &mdash; סימון ואורך הצפירות</li><li>2:46 &mdash; צפירות חובה בערפל</li><li>4:23 &mdash; צפירות תמרון ועקיפה</li><li>6:20 &mdash; מיצוף צדדי: IALA A ו-B</li><li>7:28 &mdash; מיצוף קרדינלי ביום ובלילה</li><li>9:42 &mdash; סיכום למבחן</li></ul><p>מקור: <a href="https://www.youtube.com/watch?v=ldzLv4Ivc-M">השיעור המקורי</a></p>]]></content:encoded>
+      <enclosure url="https://shakedp.github.io/yamaut/L3-p4-t1c.mp3" length="7604471" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>שיעור 4 חלק 1 מתוך 4: חבלים, ויירים וגלגלות</title>
+      <link>https://shakedp.github.io/yamaut/</link>
+      <guid isPermaLink="false">yamaut-L4-p1</guid>
+      <pubDate>Sun, 29 Nov 2026 23:00:00 +0000</pubDate>
+      <itunes:season>4</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>12:02</itunes:duration>
+      <itunes:summary>חבלים שזורים וכלואים, עומס קריעה ועומס עבודה בטוח (שישית), כמה מחלישים קשר וכליאה, תחזוקה ובטיחות, כבלי 1×19 ו-19×10, ורווח כוח במערכת גלגלות.</itunes:summary>
+      <description>&lt;p&gt;חבלים שזורים וכלואים, עומס קריעה ועומס עבודה בטוח (שישית), כמה מחלישים קשר וכליאה, תחזוקה ובטיחות, כבלי 1×19 ו-19×10, ורווח כוח במערכת גלגלות.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; פתיחה&lt;/li&gt;&lt;li&gt;1:04 &amp;mdash; טבעי מול סינתטי, שזור מול כלוא&lt;/li&gt;&lt;li&gt;3:08 &amp;mdash; עומס קריעה ועומס עבודה בטוח&lt;/li&gt;&lt;li&gt;4:02 &amp;mdash; קשר 25%, כליאה 10% ושאלת המבחן&lt;/li&gt;&lt;li&gt;5:26 &amp;mdash; בדיקה, תחזוקה ובטיחות&lt;/li&gt;&lt;li&gt;6:52 &amp;mdash; כליאת עין&lt;/li&gt;&lt;li&gt;7:35 &amp;mdash; ויירים: 1×19 ו-19×10&lt;/li&gt;&lt;li&gt;9:27 &amp;mdash; גלגלות ורווח כוח&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;מקור: &lt;a href="https://www.youtube.com/watch?v=L43s3alM5Vw"&gt;השיעור המקורי&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>חבלים שזורים וכלואים, עומס קריעה ועומס עבודה בטוח (שישית), כמה מחלישים קשר וכליאה, תחזוקה ובטיחות, כבלי 1×19 ו-19×10, ורווח כוח במערכת גלגלות.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; פתיחה</li><li>1:04 &mdash; טבעי מול סינתטי, שזור מול כלוא</li><li>3:08 &mdash; עומס קריעה ועומס עבודה בטוח</li><li>4:02 &mdash; קשר 25%, כליאה 10% ושאלת המבחן</li><li>5:26 &mdash; בדיקה, תחזוקה ובטיחות</li><li>6:52 &mdash; כליאת עין</li><li>7:35 &mdash; ויירים: 1×19 ו-19×10</li><li>9:27 &mdash; גלגלות ורווח כוח</li></ul><p>מקור: <a href="https://www.youtube.com/watch?v=L43s3alM5Vw">השיעור המקורי</a></p>]]></content:encoded>
+      <enclosure url="https://shakedp.github.io/yamaut/L4-p1-t2c.mp3" length="8664323" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>שיעור 4 חלק 2 מתוך 4: בום-ג'ק, היגוי והסחת המדחף</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L4-p2</guid>
-      <pubDate>Tue, 01 Dec 2026 23:00:00 +0000</pubDate>
-      <itunes:episode>13</itunes:episode>
+      <pubDate>Sun, 29 Nov 2026 22:00:00 +0000</pubDate>
+      <itunes:season>4</itunes:season>
+      <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>11:33</itunes:duration>
       <itunes:summary>בום-ג'ק ומיתר ראשי, איך ההגה מסובב את הסירה, טילר מול הגה, תופעת ההסחה בארבעת מצביה והמאבק בינה לבין הרוח.</itunes:summary>
@@ -182,89 +209,96 @@
       <enclosure url="https://shakedp.github.io/yamaut/L4-p2-t1c.mp3" length="8314200" type="audio/mpeg"/>
     </item>
     <item>
-      <title>14 · לא סופי – שיעור 4 חלק א': חבלים, כבלים, גלגלות, היגוי והסחה</title>
+      <title>שיעור 4 חלק 3 מתוך 4: רתיקה, חבלי היקשרות ועוגן מת</title>
       <link>https://shakedp.github.io/yamaut/</link>
-      <guid isPermaLink="false">yamaut-07</guid>
-      <pubDate>Tue, 01 Dec 2026 22:00:00 +0000</pubDate>
-      <itunes:episode>14</itunes:episode>
+      <guid isPermaLink="false">yamaut-L4-p3</guid>
+      <pubDate>Sun, 29 Nov 2026 21:00:00 +0000</pubDate>
+      <itunes:season>4</itunes:season>
+      <itunes:episode>3</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>10:54</itunes:duration>
-      <itunes:summary>לא סופי – חבלים שזורים וכלואים, עומס עבודה בטוח של שישית ומה מחליש חבל, טיפול ובטיחות, כבלי 1×19 ו-19×10, גלגלות ורווח כוח, עקרונות ההיגוי והטילר, והסחה של מדחף ימני ושמאלי מול הרוח לפי כלל 10 הקשרים.</itunes:summary>
-      <description>&lt;p&gt;לא סופי – חבלים שזורים וכלואים, עומס עבודה בטוח של שישית ומה מחליש חבל, טיפול ובטיחות, כבלי 1×19 ו-19×10, גלגלות ורווח כוח, עקרונות ההיגוי והטילר, והסחה של מדחף ימני ושמאלי מול הרוח לפי כלל 10 הקשרים.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; פתיחה וחבלים סינתטיים, שזור וכלוא&lt;/li&gt;&lt;li&gt;1:22 &amp;mdash; עומס עבודה בטוח, קשרים, טיפול ובטיחות&lt;/li&gt;&lt;li&gt;3:13 &amp;mdash; כבלי מתכת: 1×19 ו-19×10&lt;/li&gt;&lt;li&gt;4:26 &amp;mdash; גלגלות, רווח כוח ובום-ג&amp;#x27;ק&lt;/li&gt;&lt;li&gt;5:33 &amp;mdash; היגוי, זווית ההגה וטילר&lt;/li&gt;&lt;li&gt;6:37 &amp;mdash; הסחה: מדחף ימני ושמאלי&lt;/li&gt;&lt;li&gt;8:41 &amp;mdash; הסחה מול רוח וכלל 10 הקשרים&lt;/li&gt;&lt;li&gt;9:43 &amp;mdash; סיכום נקודות המבחן&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;מקור: &lt;a href="https://www.youtube.com/watch?v=L43s3alM5Vw"&gt;השיעור המקורי&lt;/a&gt;&lt;/p&gt;</description>
-      <content:encoded><![CDATA[<p>לא סופי – חבלים שזורים וכלואים, עומס עבודה בטוח של שישית ומה מחליש חבל, טיפול ובטיחות, כבלי 1×19 ו-19×10, גלגלות ורווח כוח, עקרונות ההיגוי והטילר, והסחה של מדחף ימני ושמאלי מול הרוח לפי כלל 10 הקשרים.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; פתיחה וחבלים סינתטיים, שזור וכלוא</li><li>1:22 &mdash; עומס עבודה בטוח, קשרים, טיפול ובטיחות</li><li>3:13 &mdash; כבלי מתכת: 1×19 ו-19×10</li><li>4:26 &mdash; גלגלות, רווח כוח ובום-ג&#x27;ק</li><li>5:33 &mdash; היגוי, זווית ההגה וטילר</li><li>6:37 &mdash; הסחה: מדחף ימני ושמאלי</li><li>8:41 &mdash; הסחה מול רוח וכלל 10 הקשרים</li><li>9:43 &mdash; סיכום נקודות המבחן</li></ul><p>מקור: <a href="https://www.youtube.com/watch?v=L43s3alM5Vw">השיעור המקורי</a></p>]]></content:encoded>
-      <enclosure url="https://shakedp.github.io/yamaut/07-lesson4a.mp3" length="7850354" type="audio/mpeg"/>
+      <itunes:duration>12:45</itunes:duration>
+      <itunes:summary>שלוש שיטות הרתיקה, ההכנות לכניסה למרינה, מזח צף וקבוע, בלמים וניצבים ברתיקת דופן, וחבלי מורינג צפים ושוקעים לעוגן מת.</itunes:summary>
+      <description>&lt;p&gt;שלוש שיטות הרתיקה, ההכנות לכניסה למרינה, מזח צף וקבוע, בלמים וניצבים ברתיקת דופן, וחבלי מורינג צפים ושוקעים לעוגן מת.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; מהי רתיקה ושלוש השיטות&lt;/li&gt;&lt;li&gt;1:52 &amp;mdash; שיעורי בית ותכנון הגישה&lt;/li&gt;&lt;li&gt;3:46 &amp;mdash; מזח צף, מזח קבוע ופנדרים&lt;/li&gt;&lt;li&gt;4:49 &amp;mdash; הכנות וגאנץ&amp;#x27;&lt;/li&gt;&lt;li&gt;5:26 &amp;mdash; רתיקת ירכתיים ורתיקת חרטום&lt;/li&gt;&lt;li&gt;6:59 &amp;mdash; רתיקת דופן: בלמים, ניצבים והכפלות&lt;/li&gt;&lt;li&gt;9:16 &amp;mdash; עוגן מת וחבלי מורינג&lt;/li&gt;&lt;li&gt;11:25 &amp;mdash; שאלת המבחן וסיכום&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;מקור: &lt;a href="https://www.youtube.com/watch?v=L43s3alM5Vw"&gt;השיעור המקורי&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>שלוש שיטות הרתיקה, ההכנות לכניסה למרינה, מזח צף וקבוע, בלמים וניצבים ברתיקת דופן, וחבלי מורינג צפים ושוקעים לעוגן מת.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; מהי רתיקה ושלוש השיטות</li><li>1:52 &mdash; שיעורי בית ותכנון הגישה</li><li>3:46 &mdash; מזח צף, מזח קבוע ופנדרים</li><li>4:49 &mdash; הכנות וגאנץ&#x27;</li><li>5:26 &mdash; רתיקת ירכתיים ורתיקת חרטום</li><li>6:59 &mdash; רתיקת דופן: בלמים, ניצבים והכפלות</li><li>9:16 &mdash; עוגן מת וחבלי מורינג</li><li>11:25 &mdash; שאלת המבחן וסיכום</li></ul><p>מקור: <a href="https://www.youtube.com/watch?v=L43s3alM5Vw">השיעור המקורי</a></p>]]></content:encoded>
+      <enclosure url="https://shakedp.github.io/yamaut/L4-p3-t1c.mp3" length="9179092" type="audio/mpeg"/>
     </item>
     <item>
-      <title>15 · לא סופי – שיעור 4 חלק ב': רתיקה במרינה, עוגן מת ועגינה בעוגן</title>
+      <title>שיעור 4 חלק 4 מתוך 4: עגינה, משך העגינה וסוגי עוגנים</title>
       <link>https://shakedp.github.io/yamaut/</link>
-      <guid isPermaLink="false">yamaut-08</guid>
-      <pubDate>Tue, 01 Dec 2026 21:00:00 +0000</pubDate>
-      <itunes:episode>15</itunes:episode>
+      <guid isPermaLink="false">yamaut-L4-p4</guid>
+      <pubDate>Sun, 29 Nov 2026 20:00:00 +0000</pubDate>
+      <itunes:season>4</itunes:season>
+      <itunes:episode>4</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>12:21</itunes:duration>
-      <itunes:summary>לא סופי – הכנות לכניסה למרינה, רתיקת ירכתיים, חרטום ודופן עם בלמים וניצבים, עוגן מת וחבל מורינג שוקע, ועגינה בעוגן: מעגל עגינה, נוסחת המשך, 70 מטר ושרשרת, סוגי עוגנים ועגינה ים-תיכונית.</itunes:summary>
-      <description>&lt;p&gt;לא סופי – הכנות לכניסה למרינה, רתיקת ירכתיים, חרטום ודופן עם בלמים וניצבים, עוגן מת וחבל מורינג שוקע, ועגינה בעוגן: מעגל עגינה, נוסחת המשך, 70 מטר ושרשרת, סוגי עוגנים ועגינה ים-תיכונית.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; פתיחה והכנות לפני ההגעה&lt;/li&gt;&lt;li&gt;1:57 &amp;mdash; מזח צף מול קבוע, פנדרים וקדום&lt;/li&gt;&lt;li&gt;3:08 &amp;mdash; רתיקת ירכתיים, חרטום ודופן&lt;/li&gt;&lt;li&gt;5:43 &amp;mdash; עוגן מת וחבל מורינג שוקע&lt;/li&gt;&lt;li&gt;7:04 &amp;mdash; עגינה בעוגן ומעגל עגינה&lt;/li&gt;&lt;li&gt;7:56 &amp;mdash; משך, 70 מטר ותפקיד השרשרת&lt;/li&gt;&lt;li&gt;10:11 &amp;mdash; סוגי עוגנים ועגינה ים-תיכונית&lt;/li&gt;&lt;li&gt;11:12 &amp;mdash; סיכום נקודות המבחן&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;מקור: &lt;a href="https://www.youtube.com/watch?v=L43s3alM5Vw"&gt;השיעור המקורי&lt;/a&gt;&lt;/p&gt;</description>
-      <content:encoded><![CDATA[<p>לא סופי – הכנות לכניסה למרינה, רתיקת ירכתיים, חרטום ודופן עם בלמים וניצבים, עוגן מת וחבל מורינג שוקע, ועגינה בעוגן: מעגל עגינה, נוסחת המשך, 70 מטר ושרשרת, סוגי עוגנים ועגינה ים-תיכונית.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; פתיחה והכנות לפני ההגעה</li><li>1:57 &mdash; מזח צף מול קבוע, פנדרים וקדום</li><li>3:08 &mdash; רתיקת ירכתיים, חרטום ודופן</li><li>5:43 &mdash; עוגן מת וחבל מורינג שוקע</li><li>7:04 &mdash; עגינה בעוגן ומעגל עגינה</li><li>7:56 &mdash; משך, 70 מטר ותפקיד השרשרת</li><li>10:11 &mdash; סוגי עוגנים ועגינה ים-תיכונית</li><li>11:12 &mdash; סיכום נקודות המבחן</li></ul><p>מקור: <a href="https://www.youtube.com/watch?v=L43s3alM5Vw">השיעור המקורי</a></p>]]></content:encoded>
-      <enclosure url="https://shakedp.github.io/yamaut/08-lesson4b.mp3" length="8889172" type="audio/mpeg"/>
+      <itunes:duration>14:11</itunes:duration>
+      <itunes:summary>הכנה לעגינה במפרץ, מעגל העגינה, נוסחת משך העגינה (×3 מעל 7 מ', ×7 מתחת, 70 מ'), למה השרשרת שוכבת על הקרקעית, סוגי העוגנים ועגינה ים-תיכונית.</itunes:summary>
+      <description>&lt;p&gt;הכנה לעגינה במפרץ, מעגל העגינה, נוסחת משך העגינה (×3 מעל 7 מ&amp;#x27;, ×7 מתחת, 70 מ&amp;#x27;), למה השרשרת שוכבת על הקרקעית, סוגי העוגנים ועגינה ים-תיכונית.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; עוגן, כננת ושיעורי בית&lt;/li&gt;&lt;li&gt;1:51 &amp;mdash; קרקעית ועומק בטוח&lt;/li&gt;&lt;li&gt;2:58 &amp;mdash; מעגל העגינה&lt;/li&gt;&lt;li&gt;3:39 &amp;mdash; משך העגינה: ×3, ×7 ו-70 מטר&lt;/li&gt;&lt;li&gt;6:32 &amp;mdash; השרשרת על הקרקעית והטלת העוגן&lt;/li&gt;&lt;li&gt;8:40 &amp;mdash; סוגי עוגנים&lt;/li&gt;&lt;li&gt;10:51 &amp;mdash; עגינה ים-תיכונית&lt;/li&gt;&lt;li&gt;13:00 &amp;mdash; סיכום למבחן&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;מקור: &lt;a href="https://www.youtube.com/watch?v=L43s3alM5Vw"&gt;השיעור המקורי&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>הכנה לעגינה במפרץ, מעגל העגינה, נוסחת משך העגינה (×3 מעל 7 מ&#x27;, ×7 מתחת, 70 מ&#x27;), למה השרשרת שוכבת על הקרקעית, סוגי העוגנים ועגינה ים-תיכונית.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; עוגן, כננת ושיעורי בית</li><li>1:51 &mdash; קרקעית ועומק בטוח</li><li>2:58 &mdash; מעגל העגינה</li><li>3:39 &mdash; משך העגינה: ×3, ×7 ו-70 מטר</li><li>6:32 &mdash; השרשרת על הקרקעית והטלת העוגן</li><li>8:40 &mdash; סוגי עוגנים</li><li>10:51 &mdash; עגינה ים-תיכונית</li><li>13:00 &mdash; סיכום למבחן</li></ul><p>מקור: <a href="https://www.youtube.com/watch?v=L43s3alM5Vw">השיעור המקורי</a></p>]]></content:encoded>
+      <enclosure url="https://shakedp.github.io/yamaut/L4-p4-t1c.mp3" length="10213165" type="audio/mpeg"/>
     </item>
     <item>
-      <title>16 · שיעור 5 חלק 1 מתוך 4: אזורים אסורים, ציוד חירום ויסודות מזג האוויר</title>
+      <title>שיעור 5 חלק 1 מתוך 4: שאלה 37, ציוד חובה ויסודות מזג האוויר</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L5-p1</guid>
-      <pubDate>Tue, 01 Dec 2026 20:00:00 +0000</pubDate>
-      <itunes:episode>16</itunes:episode>
+      <pubDate>Sun, 29 Nov 2026 03:00:00 +0000</pubDate>
+      <itunes:season>5</itunes:season>
+      <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>13:02</itunes:duration>
-      <itunes:summary>שאלה 37 על אזורים אסורים לשיט, ציוד בטיחות וחירום על הסיפון, ויסודות המטאורולוגיה: עונות, טמפרטורה, לחץ, לחות ורוח.</itunes:summary>
-      <description>&lt;p&gt;שאלה 37 על אזורים אסורים לשיט, ציוד בטיחות וחירום על הסיפון, ויסודות המטאורולוגיה: עונות, טמפרטורה, לחץ, לחות ורוח.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; פתיחה: אותו ים, שתי חוויות&lt;/li&gt;&lt;li&gt;1:51 &amp;mdash; שאלה 37: היכן אסור להפליג&lt;/li&gt;&lt;li&gt;3:40 &amp;mdash; שטחים סגורים ושמורות טבע&lt;/li&gt;&lt;li&gt;5:34 &amp;mdash; גאנץ&amp;#x27; ורתמת בטיחות&lt;/li&gt;&lt;li&gt;7:03 &amp;mdash; SART, EPIRB, אסדת הצלה ועוגן משנה&lt;/li&gt;&lt;li&gt;8:58 &amp;mdash; מתי לא לצאת, עונות וזווית השמש&lt;/li&gt;&lt;li&gt;10:32 &amp;mdash; לחץ ברומטרי, לחות ורוח&lt;/li&gt;&lt;li&gt;12:16 &amp;mdash; סיכום&lt;/li&gt;&lt;/ul&gt;</description>
-      <content:encoded><![CDATA[<p>שאלה 37 על אזורים אסורים לשיט, ציוד בטיחות וחירום על הסיפון, ויסודות המטאורולוגיה: עונות, טמפרטורה, לחץ, לחות ורוח.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; פתיחה: אותו ים, שתי חוויות</li><li>1:51 &mdash; שאלה 37: היכן אסור להפליג</li><li>3:40 &mdash; שטחים סגורים ושמורות טבע</li><li>5:34 &mdash; גאנץ&#x27; ורתמת בטיחות</li><li>7:03 &mdash; SART, EPIRB, אסדת הצלה ועוגן משנה</li><li>8:58 &mdash; מתי לא לצאת, עונות וזווית השמש</li><li>10:32 &mdash; לחץ ברומטרי, לחות ורוח</li><li>12:16 &mdash; סיכום</li></ul>]]></content:encoded>
+      <itunes:summary>שאלה 37 במאגר ולמה המסיחים שגויים, ציוד החובה (קדום, ריתמה, SART, EPIRB, אסדת הצלה, עוגן משני), מתי לא לצאת לים, הטיית כדור הארץ, לחץ ברומטרי ו-1013, לחות ורוח מגבוה לנמוך.</itunes:summary>
+      <description>&lt;p&gt;שאלה 37 במאגר ולמה המסיחים שגויים, ציוד החובה (קדום, ריתמה, SART, EPIRB, אסדת הצלה, עוגן משני), מתי לא לצאת לים, הטיית כדור הארץ, לחץ ברומטרי ו-1013, לחות ורוח מגבוה לנמוך.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; פתיחה: מזג אוויר סוער הוא יחסי&lt;/li&gt;&lt;li&gt;1:26 &amp;mdash; משקל המטאורולוגיה במבחן&lt;/li&gt;&lt;li&gt;1:49 &amp;mdash; שאלה 37: אזורים אסורים לשיט&lt;/li&gt;&lt;li&gt;5:45 &amp;mdash; ציוד חובה: קדום, ריתמה, SART ו-EPIRB&lt;/li&gt;&lt;li&gt;7:49 &amp;mdash; אסדת הצלה, עוגן משני ו-Mayday&lt;/li&gt;&lt;li&gt;9:03 &amp;mdash; מתי לא לצאת לים ועונות השנה&lt;/li&gt;&lt;li&gt;10:38 &amp;mdash; לחץ, 1013, לחות ורוח&lt;/li&gt;&lt;li&gt;12:16 &amp;mdash; סיכום למבחן&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded><![CDATA[<p>שאלה 37 במאגר ולמה המסיחים שגויים, ציוד החובה (קדום, ריתמה, SART, EPIRB, אסדת הצלה, עוגן משני), מתי לא לצאת לים, הטיית כדור הארץ, לחץ ברומטרי ו-1013, לחות ורוח מגבוה לנמוך.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; פתיחה: מזג אוויר סוער הוא יחסי</li><li>1:26 &mdash; משקל המטאורולוגיה במבחן</li><li>1:49 &mdash; שאלה 37: אזורים אסורים לשיט</li><li>5:45 &mdash; ציוד חובה: קדום, ריתמה, SART ו-EPIRB</li><li>7:49 &mdash; אסדת הצלה, עוגן משני ו-Mayday</li><li>9:03 &mdash; מתי לא לצאת לים ועונות השנה</li><li>10:38 &mdash; לחץ, 1013, לחות ורוח</li><li>12:16 &mdash; סיכום למבחן</li></ul>]]></content:encoded>
       <enclosure url="https://shakedp.github.io/yamaut/L5-p1-t1c.mp3" length="9387279" type="audio/mpeg"/>
     </item>
     <item>
-      <title>17 · שיעור 5 חלק 4 מתוך 4: שקעים, חזיתות, גלים ובריזות</title>
+      <title>שיעור 5 חלק 2 מתוך 4: גלים, סולם בופור וחיצי רוח</title>
+      <link>https://shakedp.github.io/yamaut/</link>
+      <guid isPermaLink="false">yamaut-L5-p2</guid>
+      <pubDate>Sun, 29 Nov 2026 02:00:00 +0000</pubDate>
+      <itunes:season>5</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>10:51</itunes:duration>
+      <itunes:summary>איך נוצרים גלים ושלושת הגורמים לגובה הגל, סולם בופור ונוסחאות ההמרה בין בופור לקשרים, קריאת חיצי רוח במפה, רוח המלטמי בים האגאי וקריאת מפת תחזית גלים.</itunes:summary>
+      <description>&lt;p&gt;איך נוצרים גלים ושלושת הגורמים לגובה הגל, סולם בופור ונוסחאות ההמרה בין בופור לקשרים, קריאת חיצי רוח במפה, רוח המלטמי בים האגאי וקריאת מפת תחזית גלים.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; פתיחה, קוריוליס ואיפה הים גבוה&lt;/li&gt;&lt;li&gt;2:00 &amp;mdash; שלושת הגורמים לגובה הגל&lt;/li&gt;&lt;li&gt;3:40 &amp;mdash; סולם בופור: בופור 5 ו-12&lt;/li&gt;&lt;li&gt;5:14 &amp;mdash; נוסחאות ההמרה בופור-קשרים&lt;/li&gt;&lt;li&gt;6:01 &amp;mdash; קריאת חיצי רוח&lt;/li&gt;&lt;li&gt;7:48 &amp;mdash; המלטמי בים האגאי&lt;/li&gt;&lt;li&gt;8:26 &amp;mdash; מפת תחזית הגלים&lt;/li&gt;&lt;li&gt;9:57 &amp;mdash; סיכום למבחן&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded><![CDATA[<p>איך נוצרים גלים ושלושת הגורמים לגובה הגל, סולם בופור ונוסחאות ההמרה בין בופור לקשרים, קריאת חיצי רוח במפה, רוח המלטמי בים האגאי וקריאת מפת תחזית גלים.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; פתיחה, קוריוליס ואיפה הים גבוה</li><li>2:00 &mdash; שלושת הגורמים לגובה הגל</li><li>3:40 &mdash; סולם בופור: בופור 5 ו-12</li><li>5:14 &mdash; נוסחאות ההמרה בופור-קשרים</li><li>6:01 &mdash; קריאת חיצי רוח</li><li>7:48 &mdash; המלטמי בים האגאי</li><li>8:26 &mdash; מפת תחזית הגלים</li><li>9:57 &mdash; סיכום למבחן</li></ul>]]></content:encoded>
+      <enclosure url="https://shakedp.github.io/yamaut/L5-p2-t1c.mp3" length="7810756" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>שיעור 5 חלק 3 מתוך 4: עננים, מפות סינופטיות ואיזוברים</title>
+      <link>https://shakedp.github.io/yamaut/</link>
+      <guid isPermaLink="false">yamaut-L5-p3</guid>
+      <pubDate>Sun, 29 Nov 2026 01:00:00 +0000</pubDate>
+      <itunes:season>5</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>10:21</itunes:duration>
+      <itunes:summary>ברומטר וסוגי עננים עם דגש על קומולוס נימבוס, רמה ושקע במפה הסינופטית, איזוברים וכיווני הסיבוב, רוח מול זרם, צפיפות איזוברים והסתרה, וסדר ניתוח מפה למבחן.</itunes:summary>
+      <description>&lt;p&gt;ברומטר וסוגי עננים עם דגש על קומולוס נימבוס, רמה ושקע במפה הסינופטית, איזוברים וכיווני הסיבוב, רוח מול זרם, צפיפות איזוברים והסתרה, וסדר ניתוח מפה למבחן.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; פתיחה: ימאים בלי מודלים&lt;/li&gt;&lt;li&gt;1:30 &amp;mdash; היווצרות ענן ובסיס הענן&lt;/li&gt;&lt;li&gt;2:13 &amp;mdash; ברומטר וקומולוס נימבוס&lt;/li&gt;&lt;li&gt;4:02 &amp;mdash; רמה, שקע ואיזוברים&lt;/li&gt;&lt;li&gt;5:05 &amp;mdash; כיווני סיבוב, רוח וזרם&lt;/li&gt;&lt;li&gt;7:12 &amp;mdash; צפיפות איזוברים והסתרה&lt;/li&gt;&lt;li&gt;8:22 &amp;mdash; סדר ניתוח מפה ודרדנלים&lt;/li&gt;&lt;li&gt;9:11 &amp;mdash; סיכום למבחן&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded><![CDATA[<p>ברומטר וסוגי עננים עם דגש על קומולוס נימבוס, רמה ושקע במפה הסינופטית, איזוברים וכיווני הסיבוב, רוח מול זרם, צפיפות איזוברים והסתרה, וסדר ניתוח מפה למבחן.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; פתיחה: ימאים בלי מודלים</li><li>1:30 &mdash; היווצרות ענן ובסיס הענן</li><li>2:13 &mdash; ברומטר וקומולוס נימבוס</li><li>4:02 &mdash; רמה, שקע ואיזוברים</li><li>5:05 &mdash; כיווני סיבוב, רוח וזרם</li><li>7:12 &mdash; צפיפות איזוברים והסתרה</li><li>8:22 &mdash; סדר ניתוח מפה ודרדנלים</li><li>9:11 &mdash; סיכום למבחן</li></ul>]]></content:encoded>
+      <enclosure url="https://shakedp.github.io/yamaut/L5-p3-t1c.mp3" length="7454675" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>שיעור 5 חלק 4 מתוך 4: השקע הקפריסאי, חזיתות, גלים ובריזה</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L5-p4</guid>
-      <pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate>
-      <itunes:episode>17</itunes:episode>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:season>5</itunes:season>
+      <itunes:episode>4</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>15:18</itunes:duration>
-      <itunes:summary>השקע הקפריסאי והחזיתות החמה והקרה, סימונים במפות, אפיק, רכס ואוכף, סוגי גלים, ובריזות ורוחות הרים.</itunes:summary>
-      <description>&lt;p&gt;השקע הקפריסאי והחזיתות החמה והקרה, סימונים במפות, אפיק, רכס ואוכף, סוגי גלים, ובריזות ורוחות הרים.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; פתיחה: ברומטר צונח ביום בהיר&lt;/li&gt;&lt;li&gt;2:02 &amp;mdash; השקע הקפריסאי&lt;/li&gt;&lt;li&gt;3:10 &amp;mdash; החזית החמה ועננותה&lt;/li&gt;&lt;li&gt;5:19 &amp;mdash; החזית הקרה וחלון ההיערכות&lt;/li&gt;&lt;li&gt;7:10 &amp;mdash; סימוני חזיתות, אפיק, רכס ואוכף&lt;/li&gt;&lt;li&gt;8:55 &amp;mdash; ים לבן, סוגי גלים וצונאמי&lt;/li&gt;&lt;li&gt;11:20 &amp;mdash; בריזות ורוחות הרים&lt;/li&gt;&lt;li&gt;13:59 &amp;mdash; סיכום&lt;/li&gt;&lt;/ul&gt;</description>
-      <content:encoded><![CDATA[<p>השקע הקפריסאי והחזיתות החמה והקרה, סימונים במפות, אפיק, רכס ואוכף, סוגי גלים, ובריזות ורוחות הרים.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; פתיחה: ברומטר צונח ביום בהיר</li><li>2:02 &mdash; השקע הקפריסאי</li><li>3:10 &mdash; החזית החמה ועננותה</li><li>5:19 &mdash; החזית הקרה וחלון ההיערכות</li><li>7:10 &mdash; סימוני חזיתות, אפיק, רכס ואוכף</li><li>8:55 &mdash; ים לבן, סוגי גלים וצונאמי</li><li>11:20 &mdash; בריזות ורוחות הרים</li><li>13:59 &mdash; סיכום</li></ul>]]></content:encoded>
+      <itunes:summary>השקע הקפריסאי והחזיתות החמה והקרה, אפיק, רכס ואוכף, שלושת סוגי הגלים, הצונאמי כידע כללי, בריזת יום ולילה ורוחות קטבטיות.</itunes:summary>
+      <description>&lt;p&gt;השקע הקפריסאי והחזיתות החמה והקרה, אפיק, רכס ואוכף, שלושת סוגי הגלים, הצונאמי כידע כללי, בריזת יום ולילה ורוחות קטבטיות.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; פתיחה: כשהברומטר צונח&lt;/li&gt;&lt;li&gt;2:02 &amp;mdash; השקע הקפריסאי&lt;/li&gt;&lt;li&gt;3:30 &amp;mdash; החזית החמה ויצירת עננים&lt;/li&gt;&lt;li&gt;5:15 &amp;mdash; בין החזיתות והחזית הקרה&lt;/li&gt;&lt;li&gt;7:08 &amp;mdash; סימוני חזיתות, אפיק, רכס ואוכף&lt;/li&gt;&lt;li&gt;8:55 &amp;mdash; שלושת סוגי הגלים&lt;/li&gt;&lt;li&gt;10:11 &amp;mdash; צונאמי (ידע כללי, לא למבחן)&lt;/li&gt;&lt;li&gt;11:23 &amp;mdash; בריזה, רוחות הרים וסיכום&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded><![CDATA[<p>השקע הקפריסאי והחזיתות החמה והקרה, אפיק, רכס ואוכף, שלושת סוגי הגלים, הצונאמי כידע כללי, בריזת יום ולילה ורוחות קטבטיות.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; פתיחה: כשהברומטר צונח</li><li>2:02 &mdash; השקע הקפריסאי</li><li>3:30 &mdash; החזית החמה ויצירת עננים</li><li>5:15 &mdash; בין החזיתות והחזית הקרה</li><li>7:08 &mdash; סימוני חזיתות, אפיק, רכס ואוכף</li><li>8:55 &mdash; שלושת סוגי הגלים</li><li>10:11 &mdash; צונאמי (ידע כללי, לא למבחן)</li><li>11:23 &mdash; בריזה, רוחות הרים וסיכום</li></ul>]]></content:encoded>
       <enclosure url="https://shakedp.github.io/yamaut/L5-p4-t1c.mp3" length="11015677" type="audio/mpeg"/>
     </item>
     <item>
-      <title>18 · לא סופי – שיעור 5 חלק א': ציוד חובה ויסודות המטאורולוגיה</title>
-      <link>https://shakedp.github.io/yamaut/</link>
-      <guid isPermaLink="false">yamaut-09</guid>
-      <pubDate>Tue, 01 Dec 2026 18:00:00 +0000</pubDate>
-      <itunes:episode>18</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>12:34</itunes:duration>
-      <itunes:summary>לא סופי – ציוד החובה בסירה (קדום, ריתמה, SART, EPIRB, אסדת הצלה, עוגן משני) ויסודות המטאורולוגיה למבחן: לחץ תקני 1013, רוח וגלים, סולם בופור ונוסחאותיו, חצי רוח, הכלל רוח-מאיפה זרם-לאן והמלטמי.</itunes:summary>
-      <description>&lt;p&gt;לא סופי – ציוד החובה בסירה (קדום, ריתמה, SART, EPIRB, אסדת הצלה, עוגן משני) ויסודות המטאורולוגיה למבחן: לחץ תקני 1013, רוח וגלים, סולם בופור ונוסחאותיו, חצי רוח, הכלל רוח-מאיפה זרם-לאן והמלטמי.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; פתיחה ושאלה 37: אזורים אסורים לשיט&lt;/li&gt;&lt;li&gt;1:49 &amp;mdash; ציוד בטיחות וחירום&lt;/li&gt;&lt;li&gt;4:19 &amp;mdash; מזג אוויר סוער ועונות השנה&lt;/li&gt;&lt;li&gt;5:40 &amp;mdash; לחץ ברומטרי, 1013 ולחות&lt;/li&gt;&lt;li&gt;6:37 &amp;mdash; עוצמת הרוח וגובה הגלים&lt;/li&gt;&lt;li&gt;8:14 &amp;mdash; סולם בופור ונוסחאות ההמרה&lt;/li&gt;&lt;li&gt;9:23 &amp;mdash; רוח מול זרם וחצי רוח במפה&lt;/li&gt;&lt;li&gt;10:25 &amp;mdash; המלטמי, מפות גלים וסיכום למבחן&lt;/li&gt;&lt;/ul&gt;</description>
-      <content:encoded><![CDATA[<p>לא סופי – ציוד החובה בסירה (קדום, ריתמה, SART, EPIRB, אסדת הצלה, עוגן משני) ויסודות המטאורולוגיה למבחן: לחץ תקני 1013, רוח וגלים, סולם בופור ונוסחאותיו, חצי רוח, הכלל רוח-מאיפה זרם-לאן והמלטמי.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; פתיחה ושאלה 37: אזורים אסורים לשיט</li><li>1:49 &mdash; ציוד בטיחות וחירום</li><li>4:19 &mdash; מזג אוויר סוער ועונות השנה</li><li>5:40 &mdash; לחץ ברומטרי, 1013 ולחות</li><li>6:37 &mdash; עוצמת הרוח וגובה הגלים</li><li>8:14 &mdash; סולם בופור ונוסחאות ההמרה</li><li>9:23 &mdash; רוח מול זרם וחצי רוח במפה</li><li>10:25 &mdash; המלטמי, מפות גלים וסיכום למבחן</li></ul>]]></content:encoded>
-      <enclosure url="https://shakedp.github.io/yamaut/09-lesson5a.mp3" length="9045597" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>19 · לא סופי – שיעור 5 חלק ב': מפות סינופטיות, חזיתות ורוחות מקומיות</title>
-      <link>https://shakedp.github.io/yamaut/</link>
-      <guid isPermaLink="false">yamaut-10</guid>
-      <pubDate>Tue, 01 Dec 2026 17:00:00 +0000</pubDate>
-      <itunes:episode>19</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>12:49</itunes:duration>
-      <itunes:summary>לא סופי – איך קוראים מפה סינופטית למבחן – רמה ושקע, איזוברים וכיוון הרוח בנקודה, השקע הקפריסאי והחזיתות, סוגי גלים, בריזה ורוחות קטבטית ואנבטית.</itunes:summary>
-      <description>&lt;p&gt;לא סופי – איך קוראים מפה סינופטית למבחן – רמה ושקע, איזוברים וכיוון הרוח בנקודה, השקע הקפריסאי והחזיתות, סוגי גלים, בריזה ורוחות קטבטית ואנבטית.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; פתיחה&lt;/li&gt;&lt;li&gt;1:33 &amp;mdash; ברומטר וענן קומולונימבוס&lt;/li&gt;&lt;li&gt;3:19 &amp;mdash; רמה, שקע ואיזוברים&lt;/li&gt;&lt;li&gt;4:39 &amp;mdash; כיוון הרוח בנקודה במפה&lt;/li&gt;&lt;li&gt;6:16 &amp;mdash; הסתרה וגאוגרפיה למבחן&lt;/li&gt;&lt;li&gt;7:24 &amp;mdash; השקע הקפריסאי והחזיתות&lt;/li&gt;&lt;li&gt;8:50 &amp;mdash; אפיק, רכס, אוכף וסוגי גלים&lt;/li&gt;&lt;li&gt;10:20 &amp;mdash; בריזה, מחזור הרוח ורוחות הרים&lt;/li&gt;&lt;/ul&gt;</description>
-      <content:encoded><![CDATA[<p>לא סופי – איך קוראים מפה סינופטית למבחן – רמה ושקע, איזוברים וכיוון הרוח בנקודה, השקע הקפריסאי והחזיתות, סוגי גלים, בריזה ורוחות קטבטית ואנבטית.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; פתיחה</li><li>1:33 &mdash; ברומטר וענן קומולונימבוס</li><li>3:19 &mdash; רמה, שקע ואיזוברים</li><li>4:39 &mdash; כיוון הרוח בנקודה במפה</li><li>6:16 &mdash; הסתרה וגאוגרפיה למבחן</li><li>7:24 &mdash; השקע הקפריסאי והחזיתות</li><li>8:50 &mdash; אפיק, רכס, אוכף וסוגי גלים</li><li>10:20 &mdash; בריזה, מחזור הרוח ורוחות הרים</li></ul>]]></content:encoded>
-      <enclosure url="https://shakedp.github.io/yamaut/10-lesson5b.mp3" length="9233621" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>20 · שיעור 6 חלק 1 מתוך 5: תקלות הגה, קריעת ונטה ושבר תורן</title>
+      <title>שיעור 6 חלק 1 מתוך 5: תקלות הגה, קריעת ונטה ושבר תורן</title>
       <link>https://shakedp.github.io/yamaut/</link>
       <guid isPermaLink="false">yamaut-L6-p1</guid>
-      <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-      <itunes:episode>20</itunes:episode>
+      <pubDate>Sat, 28 Nov 2026 07:00:00 +0000</pubDate>
+      <itunes:season>6</itunes:season>
+      <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>9:55</itunes:duration>
       <itunes:summary>מקרים ותגובות: כשלי מערכת ההגה וידית הגה חירום, אובדן דף ההגה ועוגן צף, קריעת ונטה, שבר תורן ואנטנת חירום.</itunes:summary>
@@ -273,17 +307,60 @@
       <enclosure url="https://shakedp.github.io/yamaut/L6-p1-t1c.mp3" length="7143424" type="audio/mpeg"/>
     </item>
     <item>
-      <title>21 · לא סופי – שיעור 6: מקרי חירום בים</title>
+      <title>שיעור 6 חלק 2 מתוך 5: הצפה ועלייה על שרטון</title>
       <link>https://shakedp.github.io/yamaut/</link>
-      <guid isPermaLink="false">yamaut-11</guid>
-      <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
-      <itunes:episode>21</itunes:episode>
+      <guid isPermaLink="false">yamaut-L6-p2</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
+      <itunes:season>6</itunes:season>
+      <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>15:34</itunes:duration>
-      <itunes:summary>לא סופי – סקירה מעשית של פרוטוקול החירום למבחן משיט 30: כשל היגוי, קריעת ואנטה ושבר תורן, הצפה, עלייה על שרטון, שריפה, אדם במים, סערה, נטישה לאסדת הצלה וציוד פירוטכני.</itunes:summary>
-      <description>&lt;p&gt;לא סופי – סקירה מעשית של פרוטוקול החירום למבחן משיט 30: כשל היגוי, קריעת ואנטה ושבר תורן, הצפה, עלייה על שרטון, שריפה, אדם במים, סערה, נטישה לאסדת הצלה וציוד פירוטכני.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; פתיחה&lt;/li&gt;&lt;li&gt;0:54 &amp;mdash; כשל היגוי והגה חלופי&lt;/li&gt;&lt;li&gt;2:45 &amp;mdash; קריעת ואנטה ושבר תורן&lt;/li&gt;&lt;li&gt;4:49 &amp;mdash; הצפה ואיתור החור&lt;/li&gt;&lt;li&gt;7:05 &amp;mdash; עלייה על שרטון&lt;/li&gt;&lt;li&gt;8:16 &amp;mdash; שריפה בספינה&lt;/li&gt;&lt;li&gt;9:47 &amp;mdash; אדם במים וסערה&lt;/li&gt;&lt;li&gt;12:14 &amp;mdash; נטישה, אסדת הצלה ופירוטכניקה&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;מקור: &lt;a href="https://www.youtube.com/watch?v=Gz6Xli1lnko"&gt;השיעור המקורי&lt;/a&gt;&lt;/p&gt;</description>
-      <content:encoded><![CDATA[<p>לא סופי – סקירה מעשית של פרוטוקול החירום למבחן משיט 30: כשל היגוי, קריעת ואנטה ושבר תורן, הצפה, עלייה על שרטון, שריפה, אדם במים, סערה, נטישה לאסדת הצלה וציוד פירוטכני.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; פתיחה</li><li>0:54 &mdash; כשל היגוי והגה חלופי</li><li>2:45 &mdash; קריעת ואנטה ושבר תורן</li><li>4:49 &mdash; הצפה ואיתור החור</li><li>7:05 &mdash; עלייה על שרטון</li><li>8:16 &mdash; שריפה בספינה</li><li>9:47 &mdash; אדם במים וסערה</li><li>12:14 &mdash; נטישה, אסדת הצלה ופירוטכניקה</li></ul><p>מקור: <a href="https://www.youtube.com/watch?v=Gz6Xli1lnko">השיעור המקורי</a></p>]]></content:encoded>
-      <enclosure url="https://shakedp.github.io/yamaut/11-lesson6.mp3" length="11211166" type="audio/mpeg"/>
+      <itunes:duration>10:52</itunes:duration>
+      <itunes:summary>מה עושים כשנכנסים מים לסירה: טעימת המים, משאבות ואילתורי שאיבה, איטום וקדמית חדה. ואחר כך עלייה על שרטון: נטרול הכוח המניע, הטיית היאכטה לשחרור הקיל, ולמה לא גוררים מהגוף.</itunes:summary>
+      <description>&lt;p&gt;מה עושים כשנכנסים מים לסירה: טעימת המים, משאבות ואילתורי שאיבה, איטום וקדמית חדה. ואחר כך עלייה על שרטון: נטרול הכוח המניע, הטיית היאכטה לשחרור הקיל, ולמה לא גוררים מהגוף.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; פתיחה: שתי הקטסטרופות&lt;/li&gt;&lt;li&gt;0:57 &amp;mdash; בילג&amp;#x27;, מצוף וטעימת המים&lt;/li&gt;&lt;li&gt;2:24 &amp;mdash; מים מתוקים לא מטביעים; סדר הפעולות&lt;/li&gt;&lt;li&gt;3:16 &amp;mdash; משאבות ואילתורי שאיבה&lt;/li&gt;&lt;li&gt;4:22 &amp;mdash; איטום, חשמל וקדמית חדה&lt;/li&gt;&lt;li&gt;6:12 &amp;mdash; עלייה על שרטון: סיבות וסכנות&lt;/li&gt;&lt;li&gt;7:08 &amp;mdash; סדר הפעולות והורדה בהטיה&lt;/li&gt;&lt;li&gt;9:35 &amp;mdash; השוקה, גאות, גרירה וסיכום&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;מקור: &lt;a href="https://www.youtube.com/watch?v=Gz6Xli1lnko"&gt;השיעור המקורי&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>מה עושים כשנכנסים מים לסירה: טעימת המים, משאבות ואילתורי שאיבה, איטום וקדמית חדה. ואחר כך עלייה על שרטון: נטרול הכוח המניע, הטיית היאכטה לשחרור הקיל, ולמה לא גוררים מהגוף.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; פתיחה: שתי הקטסטרופות</li><li>0:57 &mdash; בילג&#x27;, מצוף וטעימת המים</li><li>2:24 &mdash; מים מתוקים לא מטביעים; סדר הפעולות</li><li>3:16 &mdash; משאבות ואילתורי שאיבה</li><li>4:22 &mdash; איטום, חשמל וקדמית חדה</li><li>6:12 &mdash; עלייה על שרטון: סיבות וסכנות</li><li>7:08 &mdash; סדר הפעולות והורדה בהטיה</li><li>9:35 &mdash; השוקה, גאות, גרירה וסיכום</li></ul><p>מקור: <a href="https://www.youtube.com/watch?v=Gz6Xli1lnko">השיעור המקורי</a></p>]]></content:encoded>
+      <enclosure url="https://shakedp.github.io/yamaut/L6-p2-t1c.mp3" length="7823049" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>שיעור 6 חלק 3 מתוך 5: שריפה ואדם בים</title>
+      <link>https://shakedp.github.io/yamaut/</link>
+      <guid isPermaLink="false">yamaut-L6-p3</guid>
+      <pubDate>Sat, 28 Nov 2026 05:00:00 +0000</pubDate>
+      <itunes:season>6</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>10:37</itunes:duration>
+      <itunes:summary>משולש האש, אמצעי הכיבוי וסדר הפעולות בשריפה, כולל שריפה בתא המנוע וכללי המניעה. אחר כך אדם בים: הסיפור של מיכה, ריתמת בטיחות, קשר עין ו-MOB, ומתי זה הופך לאירוע מצוקה.</itunes:summary>
+      <description>&lt;p&gt;משולש האש, אמצעי הכיבוי וסדר הפעולות בשריפה, כולל שריפה בתא המנוע וכללי המניעה. אחר כך אדם בים: הסיפור של מיכה, ריתמת בטיחות, קשר עין ו-MOB, ומתי זה הופך לאירוע מצוקה.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; יאכטה דליקה&lt;/li&gt;&lt;li&gt;1:03 &amp;mdash; משולש האש ואמצעי הכיבוי&lt;/li&gt;&lt;li&gt;2:59 &amp;mdash; סדר הפעולות בשריפה&lt;/li&gt;&lt;li&gt;4:23 &amp;mdash; שריפה על הסיפון ובתא המנוע&lt;/li&gt;&lt;li&gt;5:28 &amp;mdash; 95% בני אדם: כללי המניעה&lt;/li&gt;&lt;li&gt;6:16 &amp;mdash; אדם בים: הסיפור של מיכה&lt;/li&gt;&lt;li&gt;7:55 &amp;mdash; ריתמה, משמרת לבד ופרוטוקול MOB&lt;/li&gt;&lt;li&gt;9:56 &amp;mdash; סיכום למבחן&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;מקור: &lt;a href="https://www.youtube.com/watch?v=Gz6Xli1lnko"&gt;השיעור המקורי&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>משולש האש, אמצעי הכיבוי וסדר הפעולות בשריפה, כולל שריפה בתא המנוע וכללי המניעה. אחר כך אדם בים: הסיפור של מיכה, ריתמת בטיחות, קשר עין ו-MOB, ומתי זה הופך לאירוע מצוקה.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; יאכטה דליקה</li><li>1:03 &mdash; משולש האש ואמצעי הכיבוי</li><li>2:59 &mdash; סדר הפעולות בשריפה</li><li>4:23 &mdash; שריפה על הסיפון ובתא המנוע</li><li>5:28 &mdash; 95% בני אדם: כללי המניעה</li><li>6:16 &mdash; אדם בים: הסיפור של מיכה</li><li>7:55 &mdash; ריתמה, משמרת לבד ופרוטוקול MOB</li><li>9:56 &mdash; סיכום למבחן</li></ul><p>מקור: <a href="https://www.youtube.com/watch?v=Gz6Xli1lnko">השיעור המקורי</a></p>]]></content:encoded>
+      <enclosure url="https://shakedp.github.io/yamaut/L6-p3-t1c.mp3" length="7651192" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>שיעור 6 חלק 4 מתוך 5: סערה: run before והיו-טו</title>
+      <link>https://shakedp.github.io/yamaut/</link>
+      <guid isPermaLink="false">yamaut-L6-p4</guid>
+      <pubDate>Sat, 28 Nov 2026 04:00:00 +0000</pubDate>
+      <itunes:season>6</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>8:41</itunes:duration>
+      <itunes:summary>איך מפליגים בים סוער: לא דופן לגלים, חרטום ב-20–40 מעלות או ירכתיים לגלים עם עוגן צף (run before) ואורך חבל של פעם וחצי אורך גל. והיו-טו כשלב ההיערכות שלפני ה-run before.</itunes:summary>
+      <description>&lt;p&gt;איך מפליגים בים סוער: לא דופן לגלים, חרטום ב-20–40 מעלות או ירכתיים לגלים עם עוגן צף (run before) ואורך חבל של פעם וחצי אורך גל. והיו-טו כשלב ההיערכות שלפני ה-run before.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; תמונה: יאכטה בסערה&lt;/li&gt;&lt;li&gt;1:00 &amp;mdash; לא דופן לגלים; חרטום ב-20–40&lt;/li&gt;&lt;li&gt;2:00 &amp;mdash; ירכתיים לגלים ו-run before&lt;/li&gt;&lt;li&gt;2:49 &amp;mdash; מבנה ופריסת העוגן הצף&lt;/li&gt;&lt;li&gt;4:36 &amp;mdash; פעם וחצי אורך גל&lt;/li&gt;&lt;li&gt;5:09 &amp;mdash; היו-טו: השלב שלפני&lt;/li&gt;&lt;li&gt;6:10 &amp;mdash; איך עושים היו-טו&lt;/li&gt;&lt;li&gt;7:40 &amp;mdash; שאלת המאגר וסיכום&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;מקור: &lt;a href="https://www.youtube.com/watch?v=Gz6Xli1lnko"&gt;השיעור המקורי&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>איך מפליגים בים סוער: לא דופן לגלים, חרטום ב-20–40 מעלות או ירכתיים לגלים עם עוגן צף (run before) ואורך חבל של פעם וחצי אורך גל. והיו-טו כשלב ההיערכות שלפני ה-run before.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; תמונה: יאכטה בסערה</li><li>1:00 &mdash; לא דופן לגלים; חרטום ב-20–40</li><li>2:00 &mdash; ירכתיים לגלים ו-run before</li><li>2:49 &mdash; מבנה ופריסת העוגן הצף</li><li>4:36 &mdash; פעם וחצי אורך גל</li><li>5:09 &mdash; היו-טו: השלב שלפני</li><li>6:10 &mdash; איך עושים היו-טו</li><li>7:40 &mdash; שאלת המאגר וסיכום</li></ul><p>מקור: <a href="https://www.youtube.com/watch?v=Gz6Xli1lnko">השיעור המקורי</a></p>]]></content:encoded>
+      <enclosure url="https://shakedp.github.io/yamaut/L6-p4-t1c.mp3" length="6251873" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>שיעור 6 חלק 5 מתוך 5: נטישה, אסדת הצלה וציוד פירוטכני</title>
+      <link>https://shakedp.github.io/yamaut/</link>
+      <guid isPermaLink="false">yamaut-L6-p5</guid>
+      <pubDate>Sat, 28 Nov 2026 03:00:00 +0000</pubDate>
+      <itunes:season>6</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>12:17</itunes:duration>
+      <itunes:summary>מתי ואיך נוטשים: נטישה סדורה וחפוזה, הפיינטר והמנגנון ההידרוסטטי, ומה עושים באסדה. ואחר כך הציוד הפירוטכני, הכמויות לשיט חופי ובינלאומי ושאלות המאגר.</itunes:summary>
+      <description>&lt;p&gt;מתי ואיך נוטשים: נטישה סדורה וחפוזה, הפיינטר והמנגנון ההידרוסטטי, ומה עושים באסדה. ואחר כך הציוד הפירוטכני, הכמויות לשיט חופי ובינלאומי ושאלות המאגר.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;פרקים&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;0:00 &amp;mdash; פתיחה&lt;/li&gt;&lt;li&gt;0:39 &amp;mdash; מתי נוטשים: איפה שבטוח יותר&lt;/li&gt;&lt;li&gt;1:45 &amp;mdash; הכנות לנטישה וקריאת מצוקה&lt;/li&gt;&lt;li&gt;2:39 &amp;mdash; נטישה סדורה: הפיינטר מנפח&lt;/li&gt;&lt;li&gt;4:18 &amp;mdash; נטישה חפוזה: המנגנון ההידרוסטטי&lt;/li&gt;&lt;li&gt;5:36 &amp;mdash; באסדה: חגורות, כדורים, צום וסטיקלייטים&lt;/li&gt;&lt;li&gt;7:50 &amp;mdash; אסדה הפוכה ושאלת המאגר&lt;/li&gt;&lt;li&gt;9:04 &amp;mdash; ציוד פירוטכני, שאלות וסיכום&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;מקור: &lt;a href="https://www.youtube.com/watch?v=Gz6Xli1lnko"&gt;השיעור המקורי&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>מתי ואיך נוטשים: נטישה סדורה וחפוזה, הפיינטר והמנגנון ההידרוסטטי, ומה עושים באסדה. ואחר כך הציוד הפירוטכני, הכמויות לשיט חופי ובינלאומי ושאלות המאגר.</p><p><strong>פרקים</strong></p><ul><li>0:00 &mdash; פתיחה</li><li>0:39 &mdash; מתי נוטשים: איפה שבטוח יותר</li><li>1:45 &mdash; הכנות לנטישה וקריאת מצוקה</li><li>2:39 &mdash; נטישה סדורה: הפיינטר מנפח</li><li>4:18 &mdash; נטישה חפוזה: המנגנון ההידרוסטטי</li><li>5:36 &mdash; באסדה: חגורות, כדורים, צום וסטיקלייטים</li><li>7:50 &mdash; אסדה הפוכה ושאלת המאגר</li><li>9:04 &mdash; ציוד פירוטכני, שאלות וסיכום</li></ul><p>מקור: <a href="https://www.youtube.com/watch?v=Gz6Xli1lnko">השיעור המקורי</a></p>]]></content:encoded>
+      <enclosure url="https://shakedp.github.io/yamaut/L6-p5-t1c.mp3" length="8846866" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
