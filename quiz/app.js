@@ -1,0 +1,146 @@
+// משיט 30 self-test – one script for all pages. window.PAGE = {kind, ep?}; window.BANK, window.EPS from bank.js
+(function () {
+  const B = window.BANK, EPS = window.EPS, P = window.PAGE;
+  const KEY = "m30-progress-v1";
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
+  const save = (p) => localStorage.setItem(KEY, JSON.stringify(p));
+  let prog = load();
+  const $ = (s, r = document) => r.querySelector(s);
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const app = $("#app");
+  const epName = (n) => (EPS[n - 1] ? EPS[n - 1].title : "");
+  const shortEp = (n) => (EPS[n - 1] ? `שיעור ${EPS[n - 1].lesson} חלק ${EPS[n - 1].part}` : "");
+  const covered = (b) => b.c === "full" || b.c === "combined";
+  const pad = (n) => String(n).padStart(2, "0");
+
+  function setFor(kind, ep) {
+    if (kind === "ep") return B.filter((b) => covered(b) && b.ep <= ep);
+    if (kind === "partial") return B.filter((b) => b.c === "partial");
+    if (kind === "none") return B.filter((b) => b.c === "none");
+    return B.slice();
+  }
+  function stats(list) {
+    let r = 0, w = 0;
+    list.forEach((b) => { if (prog[b.n] === "r") r++; else if (prog[b.n] === "w") w++; });
+    return { r, w, total: list.length };
+  }
+  function bar(s) {
+    const pr = s.total ? (100 * s.r) / s.total : 0, pw = s.total ? (100 * s.w) / s.total : 0;
+    return `<div class="pbar" title="נכון ${s.r} · שגוי ${s.w} · מתוך ${s.total}"><i class="r" style="width:${pr}%"></i><i class="w" style="width:${pw}%"></i></div>`;
+  }
+
+  // ---------------- index ----------------
+  if (P.kind === "index") {
+    let rows = "", lastLesson = 0;
+    EPS.forEach((e) => {
+      if (e.lesson !== lastLesson) { rows += `<h2>שיעור ${e.lesson}</h2>`; lastLesson = e.lesson; }
+      const list = setFor("ep", e.ep), nw = list.filter((b) => b.ep === e.ep).length, s = stats(list);
+      rows += `<a class="row" href="ep${pad(e.ep)}.html"><div><div class="t">${esc(e.title)}</div>
+        <div class="m">${list.length} שאלות עד כאן · ${nw ? "+" + nw + " חדשות בפרק" : "אין שאלות חדשות בפרק"} · ✓ ${s.r} ✗ ${s.w}</div></div>${bar(s)}</a>`;
+    });
+    const sec = (href, t, kind, d) => { const l = setFor(kind), s = stats(l);
+      return `<a class="row" href="${href}"><div><div class="t">${t}</div><div class="m">${l.length} שאלות · ${d} · ✓ ${s.r} ✗ ${s.w}</div></div>${bar(s)}</a>`; };
+    app.innerHTML = `<header><h1>משיט 30 – תרגול לפי פרקי הפודקאסט</h1>
+      <p>לכל פרק בפודקאסט יש עמוד עם כל שאלות המאגר הרשמי (רשות הספנות והנמלים) שאפשר לפתור אחרי שמיעת הפודקאסט עד הפרק הזה, כולל הסבר איך מגיעים לתשובה. ההתקדמות נשמרת בדפדפן הזה.</p>
+      <p class="links"><a href="../">לפודקאסט</a> · <a href="../mashit30.xml">RSS</a></p></header>
+      ${rows}<h2>לשינון</h2>
+      ${sec("partial.html", "כיסוי חלקי", "partial", "הפודקאסט מכסה רק חלק ממה שצריך")}
+      ${sec("none.html", "לא מכוסה בפודקאסט", "none", "לא נלמד בקורס – הסבר מידע כללי או לשינון")}
+      ${sec("all.html", "כל המאגר", "all", "כל 362 השאלות לפי הסדר")}
+      <p class="foot"><button id="resetAll">איפוס כל ההתקדמות</button></p>`;
+    $("#resetAll").onclick = () => { if (confirm("לאפס את כל ההתקדמות?")) { prog = {}; save(prog); location.reload(); } };
+    return;
+  }
+
+  // ---------------- quiz page ----------------
+  const base = setFor(P.kind, P.ep);
+  const opt = { scope: P.kind === "ep" ? "all" : "all", filter: "all", shuffle: false };
+  let list = [], idx = 0;
+  const title = P.kind === "ep" ? epName(P.ep) : P.kind === "partial" ? "כיסוי חלקי – לשינון" : P.kind === "none" ? "לא מכוסה בפודקאסט – לשינון" : "כל המאגר";
+  const sub = P.kind === "ep" ? "כל השאלות שאפשר לפתור אחרי הפודקאסט עד הפרק הזה (כולל פרקים קודמים)"
+    : P.kind === "partial" ? "הפודקאסט מכסה רק חלק ממה שצריך כדי לענות – כאן כדאי לשנן. מסודר לפי הפרק שבו הנושא מופיע."
+    : P.kind === "none" ? "שאלות שהקורס לא מכסה. ההסבר מבוסס על ידע כללי בימאות, או מסומן לשינון."
+    : "כל 362 שאלות המאגר לפי מספר השאלה.";
+
+  function rebuild(keepN) {
+    let l = base.slice();
+    if (P.kind === "ep" && opt.scope === "new") l = l.filter((b) => b.ep === P.ep);
+    if (opt.filter === "todo") l = l.filter((b) => !prog[b.n]);
+    if (opt.filter === "wrong") l = l.filter((b) => prog[b.n] === "w");
+    if (opt.shuffle) { for (let i = l.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [l[i], l[j]] = [l[j], l[i]]; } }
+    else if (P.kind === "all") l.sort((a, b) => a.n - b.n);
+    else l.sort((a, b) => (a.ep || 99) - (b.ep || 99) || a.n - b.n);
+    list = l;
+    idx = keepN ? Math.max(0, list.findIndex((b) => b.n === keepN)) : 0;
+    render();
+  }
+
+  function shell() {
+    const prev = P.kind === "ep" && P.ep > 1 ? `<a href="ep${pad(P.ep - 1)}.html">→ פרק קודם</a>` : "";
+    const next = P.kind === "ep" && P.ep < 25 ? `<a href="ep${pad(P.ep + 1)}.html">פרק הבא ←</a>` : "";
+    app.innerHTML = `<header><p class="links"><a href="index.html">כל הפרקים</a>${prev ? " · " + prev : ""}${next ? " · " + next : ""}</p>
+      <h1>${esc(title)}</h1><p>${sub}</p></header>
+      <div class="controls">
+        ${P.kind === "ep" ? `<label>היקף <select id="scope"><option value="all">כל השאלות עד כאן</option><option value="new">רק החדשות בפרק הזה</option></select></label>` : ""}
+        <label>הצג <select id="filter"><option value="all">הכל</option><option value="todo">שלא עניתי</option><option value="wrong">טעויות</option></select></label>
+        <label class="chk"><input type="checkbox" id="shuffle"> ערבוב</label>
+        <button id="resetPage">איפוס העמוד</button>
+      </div>
+      <div id="stat"></div><div id="card"></div><div id="grid"></div>`;
+    if ($("#scope")) $("#scope").onchange = (e) => { opt.scope = e.target.value; rebuild(); };
+    $("#filter").onchange = (e) => { opt.filter = e.target.value; rebuild(); };
+    $("#shuffle").onchange = (e) => { opt.shuffle = e.target.checked; rebuild(); };
+    $("#resetPage").onclick = () => { if (confirm("לאפס את ההתקדמות בשאלות של העמוד הזה?")) { base.forEach((b) => delete prog[b.n]); save(prog); rebuild(); } };
+  }
+
+  function render() {
+    const s = stats(P.kind === "ep" && opt.scope === "new" ? base.filter((b) => b.ep === P.ep) : base);
+    $("#stat").innerHTML = `<div class="stat"><span>✓ ${s.r} · ✗ ${s.w} · נותרו ${s.total - s.r - s.w} מתוך ${s.total}</span>${bar(s)}</div>`;
+    $("#grid").innerHTML = list.map((b, i) => `<button class="g ${prog[b.n] === "r" ? "r" : prog[b.n] === "w" ? "w" : ""} ${i === idx ? "cur" : ""}" data-i="${i}" title="שאלה ${b.n}">${b.n}</button>`).join("");
+    $("#grid").querySelectorAll(".g").forEach((g) => (g.onclick = () => { idx = +g.dataset.i; render(); window.scrollTo({ top: $("#card").offsetTop - 10, behavior: "smooth" }); }));
+    const card = $("#card");
+    if (!list.length) { card.innerHTML = `<div class="card empty">${opt.filter === "wrong" ? "אין טעויות 🎉" : opt.filter === "todo" ? "ענית על הכל 🎉" : "אין שאלות"}</div>`; return; }
+    const b = list[idx];
+    const tag = P.kind === "ep" ? (b.ep === P.ep ? "חדשה בפרק הזה" : `נלמד ב${shortEp(b.ep)}`)
+      : P.kind === "partial" ? `כיסוי חלקי ב${shortEp(b.ep)}` : P.kind === "none" ? "לא מכוסה בקורס"
+      : b.ep ? `${b.c === "partial" ? "כיסוי חלקי" : "נלמד"} ב${shortEp(b.ep)}` : "לא מכוסה בקורס";
+    card.innerHTML = `<div class="card">
+      <div class="meta"><span>שאלה ${b.n} במאגר · ${tag}</span><span>${idx + 1} / ${list.length}</span></div>
+      <p class="q">${esc(b.q)}</p>
+      ${b.i.length ? `<div class="imgs">${b.i.map(([f, c]) => `<a href="img/${f}" target="_blank"><figure><img src="img/${f}" alt="${esc(c)}" loading="lazy"><figcaption>${esc(c)}</figcaption></figure></a>`).join("")}</div>` : ""}
+      <div class="opts">${b.o.map(([l, t]) => `<button class="opt" data-l="${l}"><b>${l}.</b><span>${esc(t)}</span></button>`).join("")}</div>
+      <div class="fb" hidden></div>
+      <div class="nav"><button id="prev" ${idx === 0 ? "disabled" : ""}>→ הקודמת</button><button id="next" class="primary" ${idx >= list.length - 1 ? "disabled" : ""}>הבאה ←</button></div>
+    </div>`;
+    const fb = card.querySelector(".fb");
+    const reveal = (chosen) => {
+      card.querySelectorAll(".opt").forEach((o) => { o.disabled = true; if (o.dataset.l === b.a) o.classList.add("right"); });
+      if (chosen && chosen !== b.a) card.querySelector(`.opt[data-l="${chosen}"]`).classList.add("wrong");
+      const ok = chosen === b.a;
+      fb.hidden = false;
+      fb.innerHTML = `${chosen ? `<div class="verdict ${ok ? "ok" : "bad"}">${ok ? "✓ נכון!" : "✗ לא נכון – התשובה הנכונה: " + b.a}</div>` : ""}
+        ${b.w ? `<div class="warn">⚠ שים לב: ${esc(b.w)}</div>` : ""}
+        <div class="expl"><b>איך מגיעים לתשובה:</b> ${esc(b.x)}</div>
+        ${b.s.length ? `<div class="src">מקור: ${b.s.map(esc).join(" · ")}</div>` : ""}`;
+    };
+    card.querySelectorAll(".opt").forEach((o) => (o.onclick = () => {
+      prog[b.n] = o.dataset.l === b.a ? "r" : "w"; save(prog);
+      reveal(o.dataset.l);
+      const s2 = stats(P.kind === "ep" && opt.scope === "new" ? base.filter((x) => x.ep === P.ep) : base);
+      $("#stat").innerHTML = `<div class="stat"><span>✓ ${s2.r} · ✗ ${s2.w} · נותרו ${s2.total - s2.r - s2.w} מתוך ${s2.total}</span>${bar(s2)}</div>`;
+      const g = $(`#grid .g[data-i="${idx}"]`); if (g) { g.classList.remove("r", "w"); g.classList.add(prog[b.n]); }
+    }));
+    $("#prev").onclick = () => { idx--; render(); };
+    $("#next").onclick = () => { idx++; render(); };
+  }
+
+  shell();
+  rebuild();
+  document.addEventListener("keydown", (e) => {
+    if (e.target.tagName === "SELECT" || e.target.tagName === "INPUT") return;
+    if (e.key === "ArrowLeft" && idx < list.length - 1) { idx++; render(); }
+    if (e.key === "ArrowRight" && idx > 0) { idx--; render(); }
+    const m = { 1: "א", 2: "ב", 3: "ג", 4: "ד" }[e.key];
+    if (m) { const o = document.querySelector(`.opt[data-l="${m}"]:not([disabled])`); if (o) o.click(); }
+  });
+})();
