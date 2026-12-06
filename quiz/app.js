@@ -106,12 +106,15 @@
       : b.ep ? `${b.c === "partial" ? "כיסוי חלקי" : "נלמד"} ב${shortEp(b.ep)}` : "לא מכוסה בקורס";
     card.innerHTML = `<div class="card">
       <div class="meta"><span>שאלה ${b.n} במאגר · ${tag}</span><span>${idx + 1} / ${list.length}</span></div>
+      <details class="exam" ${localStorage.getItem("m30-exam") === "closed" ? "" : "open"}><summary>איך השאלה נראית במבחן (מתוך קובץ המאגר הרשמי)</summary>
+        <a href="pdf/q${String(b.n).padStart(3, "0")}.png" target="_blank"><img src="pdf/q${String(b.n).padStart(3, "0")}.png" alt="שאלה ${b.n} במאגר הרשמי"></a></details>
       <p class="q">${esc(b.q)}</p>
       ${b.i.length ? `<div class="imgs">${b.i.map(([f, c]) => `<a href="img/${f}" target="_blank"><figure><img src="img/${f}" alt="${esc(c)}" loading="lazy"><figcaption>${esc(c)}</figcaption></figure></a>`).join("")}</div>` : ""}
       <div class="opts">${b.o.map(([l, t]) => `<button class="opt" data-l="${l}"><b>${l}.</b><span>${esc(t)}</span></button>`).join("")}</div>
       <div class="fb" hidden></div>
       <div class="nav"><button id="prev" ${idx === 0 ? "disabled" : ""}>→ הקודמת</button><button id="next" class="primary" ${idx >= list.length - 1 ? "disabled" : ""}>הבאה ←</button></div>
     </div>`;
+    card.querySelector("details.exam").ontoggle = (e) => localStorage.setItem("m30-exam", e.target.open ? "open" : "closed");
     const fb = card.querySelector(".fb");
     const reveal = (chosen) => {
       card.querySelectorAll(".opt").forEach((o) => { o.disabled = true; if (o.dataset.l === b.a) o.classList.add("right"); });
