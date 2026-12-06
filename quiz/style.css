@@ -39,4 +39,5 @@ figcaption{font-size:.78rem;color:var(--muted)}
 .foot{margin-top:24px;text-align:center}
 details.exam{margin:0 0 12px;border:1px solid var(--border);border-radius:8px;padding:6px 8px}
 details.exam summary{cursor:pointer;font-size:.85rem;color:var(--muted)}
-details.exam img{display:block;width:100%;height:auto;margin-top:6px;background:#fff;border-radius:4px}
+details.exam .scroll{overflow-x:auto;margin-top:6px;direction:rtl}
+details.exam img{display:block;max-width:none;width:auto;height:auto;background:#fff;border-radius:4px}

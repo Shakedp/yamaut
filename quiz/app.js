@@ -107,7 +107,7 @@
     card.innerHTML = `<div class="card">
       <div class="meta"><span>שאלה ${b.n} במאגר · ${tag}</span><span>${idx + 1} / ${list.length}</span></div>
       <details class="exam" ${localStorage.getItem("m30-exam") === "closed" ? "" : "open"}><summary>איך השאלה נראית במבחן (מתוך קובץ המאגר הרשמי)</summary>
-        <a href="pdf/q${String(b.n).padStart(3, "0")}.png" target="_blank"><img src="pdf/q${String(b.n).padStart(3, "0")}.png" alt="שאלה ${b.n} במאגר הרשמי"></a></details>
+        <div class="scroll"><a href="pdf/q${String(b.n).padStart(3, "0")}.png" target="_blank"><img src="pdf/q${String(b.n).padStart(3, "0")}.png" alt="שאלה ${b.n} במאגר הרשמי"></a></div></details>
       <p class="q">${esc(b.q)}</p>
       ${b.i.length ? `<div class="imgs">${b.i.map(([f, c]) => `<a href="img/${f}" target="_blank"><figure><img src="img/${f}" alt="${esc(c)}" loading="lazy"><figcaption>${esc(c)}</figcaption></figure></a>`).join("")}</div>` : ""}
       <div class="opts">${b.o.map(([l, t]) => `<button class="opt" data-l="${l}"><b>${l}.</b><span>${esc(t)}</span></button>`).join("")}</div>
