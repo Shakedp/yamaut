@@ -8,6 +8,77 @@
   let all = load();
   const save = () => localStorage.setItem(KEY, JSON.stringify(all));
   const pid = (kind, ep) => (kind === "ep" ? "ep" + String(ep).padStart(2, "0") : kind);
+  // ---- database sync (Neon; write-only role). The connection string is set once per device by opening
+  // the private link …/quiz/#db=<url>; it is kept only in this browser. Answers wait in an outbox until sent.
+  const REV = window.REV || "", OUTBOX = "m30-outbox", DBKEY = "m30-db";
+  const takeLink = () => {
+    if (!location.hash.startsWith("#db=")) return false;
+    localStorage.setItem(DBKEY, decodeURIComponent(location.hash.slice(4)));
+    history.replaceState(null, "", location.pathname + location.search);
+    return true;
+  };
+  takeLink();
+  addEventListener("hashchange", () => { if (takeLink()) location.reload(); });
+  const dbUrl = () => localStorage.getItem(DBKEY);
+  const outbox = () => { try { return JSON.parse(localStorage.getItem(OUTBOX)) || []; } catch (e) { return []; } };
+  const setOutbox = (o) => localStorage.setItem(OUTBOX, JSON.stringify(o));
+  const UA = navigator.userAgent;
+  const device = (/Android/.test(UA) ? "android" : /iPhone|iPad/.test(UA) ? "ios" : /Mac/.test(UA) ? "mac" : /Windows/.test(UA) ? "windows" : /Linux/.test(UA) ? "linux" : "other")
+    + " " + ((/(Edg|Firefox|Chrome|Safari)\//.exec(UA) || ["", ""])[1]).toLowerCase();
+  const uid = () => (crypto.randomUUID ? crypto.randomUUID() : Date.now() + "-" + Math.random().toString(36).slice(2));
+  const now = () => new Date().toISOString();
+  function enqueue(item) { setOutbox([...outbox(), { id: uid(), rev: REV, device, ...item }]); flush(); }
+  const COLS = {
+    answer: ["answers", ["client_id", "n", "rev", "page", "chosen", "correct", "answered_at", "ms_to_answer", "source", "device"],
+      (i) => [i.id, i.n, i.rev, i.page, i.chosen, i.correct, i.at, i.ms, i.source, i.device]],
+    event: ["events", ["client_id", "kind", "page", "n", "rev", "at", "device"],
+      (i) => [i.id, i.kind, i.page, i.n ?? null, i.rev, i.at, i.device]],
+  };
+  let flushing = false, syncErr = "";
+  async function send(items) {
+    const url = dbUrl(), host = new URL(url.replace(/^postgres(ql)?:/, "https:")).hostname;
+    for (const type of Object.keys(COLS)) {
+      const its = items.filter((i) => i.type === type); if (!its.length) continue;
+      const [table, cols, vals] = COLS[type], params = [];
+      const rows = its.map((i) => "(" + vals(i).map((v) => { params.push(v); return "$" + params.length; }).join(",") + ")");
+      const r = await fetch(`https://${host}/sql`, { method: "POST",
+        headers: { "Neon-Connection-String": url },  // no Content-Type: Neon CORS does not allow it
+        body: JSON.stringify({ query: `INSERT INTO ${table} (${cols.join(",")}) VALUES ${rows.join(",")} ON CONFLICT DO NOTHING`, params }) });
+      if (!r.ok) { const e = new Error((await r.json().catch(() => ({}))).message || "HTTP " + r.status); e.status = r.status; throw e; }
+    }
+  }
+  async function flush() {
+    syncUI();
+    if (!dbUrl() || flushing) return;
+    const items = outbox().slice(0, 100); if (!items.length) return;
+    flushing = true; let done = new Set();
+    try { await send(items); done = new Set(items.map((i) => i.id)); syncErr = ""; }
+    catch (e) {
+      syncErr = String(e.message || e);
+      if (e.status === 400) {  // the server rejected the batch: send one by one and drop only items it rejects
+        for (const i of items) {
+          try { await send([i]); done.add(i.id); }
+          catch (e2) { if (e2.status === 400) { done.add(i.id); localStorage.setItem("m30-rejected", JSON.stringify([...JSON.parse(localStorage.getItem("m30-rejected") || "[]"), { i, err: String(e2.message) }].slice(-50))); } }
+        }
+        if (done.size === items.length) syncErr = "";
+      }
+    }
+    setOutbox(outbox().filter((i) => !done.has(i.id)));
+    flushing = false; syncUI();
+    if (done.size && outbox().length) flush();
+  }
+  function syncUI() {
+    const el = document.getElementById("sync"); if (!el) return;
+    const n = outbox().length;
+    el.className = "sync " + (!dbUrl() ? "off" : n ? "pend" : "ok");
+    el.textContent = !dbUrl() ? "⚪ לא מחובר למסד הנתונים – התשובות נשמרות רק בדפדפן הזה"
+      : !n ? "🟢 כל התשובות נשמרו במסד הנתונים"
+      : `🟡 ממתינות לשמירה: ${n}` + (syncErr ? ` (${syncErr.slice(0, 60)})` : "");
+  }
+  addEventListener("online", flush);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) flush(); });
+  setInterval(flush, 30000);
+
   const ans = (p, b) => (!p[b.n] ? "" : p[b.n] === b.a ? "r" : "w");
   const $ = (s, r = document) => r.querySelector(s);
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -34,6 +105,12 @@
   }
 
   // ---------------- index ----------------
+  if (dbUrl() && !localStorage.getItem("m30-imported")) {
+    const byN = Object.fromEntries(B.map((b) => [b.n, b])), items = [];
+    for (const [page, p] of Object.entries(all)) for (const [n, chosen] of Object.entries(p))
+      if (byN[n]) items.push({ id: uid(), rev: REV, device, type: "answer", n: +n, page, chosen, correct: chosen === byN[n].a, at: null, ms: null, source: "import" });
+    setOutbox([...outbox(), ...items]); localStorage.setItem("m30-imported", now());
+  }
   function row(href, id, t, list, meta) {
     const s = stats(list, all[id] || {}), done = s.r + s.w;
     return `<div class="row"><a class="rl" href="${href}"><div class="t">${t}</div>
@@ -51,15 +128,16 @@
     const sec = (href, t, kind, d) => { const l = setFor(kind); return row(href, kind, t, l, `${l.length} שאלות · ${d}`); };
     app.innerHTML = `<header><h1>משיט 30 – תרגול לפי פרקי הפודקאסט</h1>
       <p>לכל פרק בפודקאסט יש עמוד עם כל שאלות המאגר הרשמי (רשות הספנות והנמלים) שאפשר לפתור אחרי שמיעת הפודקאסט עד הפרק הזה, כולל הסבר איך מגיעים לתשובה. ההתקדמות נשמרת בדפדפן הזה.</p>
-      <p class="links"><a href="../">לפודקאסט</a> · <a href="../mashit30.xml">RSS</a></p></header>
+      <p class="links"><a href="../">לפודקאסט</a> · <a href="../mashit30.xml">RSS</a></p><p id="sync"></p></header>
       ${rows}<h2>לשינון</h2>
       ${sec("partial.html", "כיסוי חלקי", "partial", "הפודקאסט מכסה רק חלק ממה שצריך")}
       ${sec("none.html", "לא מכוסה בפודקאסט", "none", "לא נלמד בקורס – הסבר מידע כללי או לשינון")}
       ${sec("all.html", "כל המאגר", "all", "כל 362 השאלות לפי הסדר")}
       <p class="foot"><button id="resetAll">איפוס ההתקדמות בכל החלקים</button></p>`;
-    $("#resetAll").onclick = () => { if (confirm("לאפס את ההתקדמות בכל החלקים?")) { all = {}; save(); location.reload(); } };
+    $("#resetAll").onclick = () => { if (confirm("לאפס את ההתקדמות בכל החלקים?")) { all = {}; save(); enqueue({ type: "event", kind: "reset-all", page: "", at: now() }); location.reload(); } };
     app.querySelectorAll(".clr").forEach((c) => (c.onclick = () => {
-      if (confirm("לאפס את ההתקדמות בחלק הזה?")) { delete all[c.dataset.id]; save(); location.reload(); } }));
+      if (confirm("לאפס את ההתקדמות בחלק הזה?")) { delete all[c.dataset.id]; save(); enqueue({ type: "event", kind: "reset", page: c.dataset.id, at: now() }); location.reload(); } }));
+    flush();
     return;
   }
 
@@ -92,7 +170,7 @@
     const prev = P.kind === "ep" && P.ep > 1 ? `<a href="ep${pad(P.ep - 1)}.html">→ פרק קודם</a>` : "";
     const next = P.kind === "ep" && P.ep < 25 ? `<a href="ep${pad(P.ep + 1)}.html">פרק הבא ←</a>` : "";
     app.innerHTML = `<header><p class="links"><a href="index.html">כל הפרקים</a>${prev ? " · " + prev : ""}${next ? " · " + next : ""}</p>
-      <h1>${esc(title)}</h1><p>${sub}</p></header>
+      <h1>${esc(title)}</h1><p>${sub}</p><p id="sync"></p></header>
       <div class="controls">
         ${P.kind === "ep" ? `<label>היקף <select id="scope"><option value="all">כל השאלות עד כאן</option><option value="new">רק החדשות בפרק הזה</option></select></label>` : ""}
         <label>הצג <select id="filter"><option value="all">הכל</option><option value="todo">שלא עניתי</option><option value="wrong">טעויות</option></select></label>
@@ -103,14 +181,16 @@
     if ($("#scope")) $("#scope").onchange = (e) => { opt.scope = e.target.value; rebuild(); };
     $("#filter").onchange = (e) => { opt.filter = e.target.value; rebuild(); };
     $("#shuffle").onchange = (e) => { opt.shuffle = e.target.checked; rebuild(); };
-    $("#resetPage").onclick = () => { if (confirm("לאפס את ההתקדמות בחלק הזה?")) { delete all[ID]; save(); rebuild(); } };
+    $("#resetPage").onclick = () => { if (confirm("לאפס את ההתקדמות בחלק הזה?")) { delete all[ID]; save(); enqueue({ type: "event", kind: "reset", page: ID, at: now() }); rebuild(); } };
   }
 
   function stat() {
     const s = stats(P.kind === "ep" && opt.scope === "new" ? base.filter((b) => b.ep === P.ep) : base, prog());
     $("#stat").innerHTML = `<div class="stat"><span>✓ ${s.r} · ✗ ${s.w} · נותרו ${s.total - s.r - s.w} מתוך ${s.total}</span>${bar(s)}</div>`;
   }
+  let shownAt = Date.now();
   function render() {
+    shownAt = Date.now();
     stat();
     $("#grid").innerHTML = list.map((b, i) => `<button class="g ${ans(prog(), b)} ${i === idx ? "cur" : ""}" data-i="${i}" title="שאלה ${b.n}">${b.n}</button>`).join("");
     $("#grid").querySelectorAll(".g").forEach((g) => (g.onclick = () => { idx = +g.dataset.i; render(); window.scrollTo({ top: $("#card").offsetTop - 10, behavior: "smooth" }); }));
@@ -142,10 +222,11 @@
         <div class="expl"><b>איך מגיעים לתשובה:</b> ${esc(b.x)}</div>
         ${b.s.length ? `<div class="src">מקור: ${b.s.map(esc).join(" · ")}</div>` : ""}
         <button class="again">ענה שוב על השאלה</button>`;
-      fb.querySelector(".again").onclick = () => { delete prog()[b.n]; save(); render(); };
+      fb.querySelector(".again").onclick = () => { delete prog()[b.n]; save(); enqueue({ type: "event", kind: "again", page: ID, n: b.n, at: now() }); render(); };
     };
     card.querySelectorAll(".opt").forEach((o) => (o.onclick = () => {
       prog()[b.n] = o.dataset.l; save();
+      enqueue({ type: "answer", n: b.n, page: ID, chosen: o.dataset.l, correct: o.dataset.l === b.a, at: now(), ms: Date.now() - shownAt, source: "live" });
       reveal(o.dataset.l);
       stat();
       const g = $(`#grid .g[data-i="${idx}"]`); if (g) { g.classList.remove("r", "w"); g.classList.add(ans(prog(), b)); }
@@ -157,6 +238,7 @@
 
   shell();
   rebuild();
+  flush();
   document.addEventListener("keydown", (e) => {
     if (e.target.tagName === "SELECT" || e.target.tagName === "INPUT") return;
     if (e.key === "ArrowLeft" && idx < list.length - 1) { idx++; render(); }
